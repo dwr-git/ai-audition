@@ -93,21 +93,20 @@ fn status_bar(app: &mut SoundApp, ui: &mut Ui) {
     let r = ui.max_rect();
     let s = app.engine.session();
     let mut left = format!(
-        "{} · {} {} · {} · {} · {}",
+        "{} · {} Hz · {} · {} tracks · {}",
         s.name,
         s.sample_rate.hz(),
-        crate::ru::word("Hz"),
-        crate::ru::word(match s.bit_depth {
+        match s.bit_depth {
             soundcraft_model::BitDepthSetting::Int16 => "16-bit",
             soundcraft_model::BitDepthSetting::Int24 => "24-bit",
             soundcraft_model::BitDepthSetting::Float32 => "32-bit float",
-        }),
-        crate::ru::count(s.tracks.len(), "track", "tracks"),
-        crate::ru::word(&app.ui.status)
+        },
+        s.tracks.len(),
+        app.ui.status
     );
     soundcraft_model::truncate_chars(&mut left, 4 * soundcraft_model::MAX_NAME_CHARS);
     ui.painter().text(pos2(r.min.x + 10.0, r.center().y), Align2::LEFT_CENTER, left, regular(11.0), t.text_dim);
-    let undo = app.engine.undo_label().map_or(String::new(), |l| crate::ru::word(&format!("Undo {l}")));
+    let undo = app.engine.undo_label().map_or(String::new(), |l| format!("Undo {l}"));
     ui.painter().text(
         pos2(r.max.x - 10.0, r.center().y),
         Align2::RIGHT_CENTER,
@@ -148,7 +147,7 @@ fn main_area_content(app: &mut SoundApp, ui: &mut Ui) {
     let rulers_rect = Rect::from_min_max(pos2(full.min.x, full.min.y), pos2(full.max.x, full.min.y + rulers_h));
     app.edit_layout.timeline = [tl.min.x, tl.min.y, tl.max.x, tl.max.y];
     follow_zoom_toggle(app);
-    crate::theme::paint_canvas_fill(ui.painter(), full, t.window_bg);
+    ui.painter().rect_filled(full, 0.0, t.window_bg);
     scroll_and_zoom(app, ui, full, tl);
     draw_rulers(app, ui, rulers_rect, tl, &rulers);
     views_button(app, ui, rulers_rect);

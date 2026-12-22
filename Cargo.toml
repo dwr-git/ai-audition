@@ -1,8 +1,6 @@
 [workspace]
 resolver = "3"
 members = ["crates/*", "apps/*", "xtask"]
-# AI Звук: egui with the interface translator hook (vendor/egui/Cargo.toml).
-exclude = ["vendor"]
 default-members = ["crates/*", "apps/*", "xtask"]
 
 [workspace.package]
@@ -27,9 +25,6 @@ soundcraft-engine = { path = "crates/engine" }
 soundcraft-playback = { path = "crates/playback" }
 soundcraft-automation = { path = "crates/automation" }
 soundcraft-ui-egui = { path = "crates/ui-egui" }
-
-# The browser boot module (apps/soundcraft-web-boot) inflates the app's parts where the browser can't.
-flate2 = { version = "1.1", default-features = false, features = ["rust_backend"] }
 
 # foundation
 thiserror = "2"
@@ -61,7 +56,7 @@ craft-media = { version = "0.1.0", git = "https://github.com/storytold/craft-lib
 # types with craft-media, so both stay on one rev.
 # Standard MIDI Files and the note/controller model, shared with the other craft apps.
 craft-midi = { version = "0.1.0", git = "https://github.com/storytold/craft-libs", rev = "7db4645d1f1673df3b064de32faa3335bcdd7aed", features = ["serde"] }
-craft-audio = { version = "0.1.0", git = "https://github.com/storytold/craft-libs", rev = "7db4645d1f1673df3b064de32faa3335bcdd7aed", features = ["decode", "lossless-encode", "mp3-encode", "peaks", "serde"] }
+craft-audio = { version = "0.1.0", git = "https://github.com/storytold/craft-libs", rev = "7db4645d1f1673df3b064de32faa3335bcdd7aed", features = ["decode", "lossless-encode", "peaks", "serde"] }
 # craft-update: app-specific pretend versions apply to startup and manual checks.
 craft-update = { version = "=0.1.0", git = "https://github.com/storytold/craft-libs", rev = "6e03f65bf45181db77ba6229716e6624db9eb25b", features = ["egui"] }
 
@@ -107,25 +102,13 @@ lto = "thin"
 codegen-units = 16
 debug = 0
 
-# The browser build (apps/soundcraft-web, AI Звук): small and fast to download.
-[profile.web-release]
-inherits = "release"
-opt-level = "s"
-lto = "fat"
-codegen-units = 1
-debug = false
-strip = true
-panic = "abort"
-
 # Keep the complete egui family and native event bridge on reviewed fork commits.
 [patch.crates-io]
 ecolor = { git = "https://github.com/storytold/egui.git", rev = "6d518fc799681571963842f95b55a6b68431b15a" }
 emath = { git = "https://github.com/storytold/egui.git", rev = "6d518fc799681571963842f95b55a6b68431b15a" }
 epaint = { git = "https://github.com/storytold/egui.git", rev = "6d518fc799681571963842f95b55a6b68431b15a" }
 epaint_default_fonts = { git = "https://github.com/storytold/egui.git", rev = "6d518fc799681571963842f95b55a6b68431b15a" }
-# AI Звук: egui itself is vendored with one addition, the interface translator hook
-# (vendor/egui/Cargo.toml); the rest of the egui family stays on the fork.
-egui = { path = "vendor/egui" }
+egui = { git = "https://github.com/storytold/egui.git", rev = "6d518fc799681571963842f95b55a6b68431b15a" }
 egui-winit = { git = "https://github.com/storytold/egui.git", rev = "6d518fc799681571963842f95b55a6b68431b15a" }
 egui-wgpu = { git = "https://github.com/storytold/egui.git", rev = "6d518fc799681571963842f95b55a6b68431b15a" }
 egui_glow = { git = "https://github.com/storytold/egui.git", rev = "6d518fc799681571963842f95b55a6b68431b15a" }
@@ -136,8 +119,3 @@ eframe = { git = "https://github.com/storytold/egui.git", rev = "6d518fc79968157
 egui_demo_lib = { git = "https://github.com/storytold/egui.git", rev = "6d518fc799681571963842f95b55a6b68431b15a" }
 egui_inspection = { git = "https://github.com/storytold/egui.git", rev = "6d518fc799681571963842f95b55a6b68431b15a" }
 winit = { git = "https://github.com/storytold/winit.git", rev = "a517b3846ee8457d84ee4975110bfda6797c44dc" }
-
-# The fork's own crates (eframe, egui-winit, egui-wgpu…) reach egui inside the fork's workspace:
-# point them at the vendored copy too, so there is one egui.
-[patch."https://github.com/storytold/egui.git"]
-egui = { path = "vendor/egui" }
