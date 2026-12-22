@@ -1,0 +1,2459 @@
+# Русский перевод AI Звук: английский <TAB> русский (как в строке Rust: \n, \"). Из него сборка делает crates/ui-egui/locales/ru/mod.rs.
+ (alternate playlist)	 (другой плейлист)
+ (resampled to the device rate)	 (с пересчётом под устройство)
+ It is used by {users}	 Используют: {users}
+ The file stays on disk.	 Файл остаётся на диске.
+ The files stay on disk.	 Файлы остаются на диске.
+ The tracks inside the folder stay in the session.	 Дорожки из папки остаются в проекте.
+ They are used by {users}	 Используют: {users}
+ \"{name}\" is used by {users}	 «{name}» используют {users}
+ {n} of the files are used by {users}	 Файлов используют {users}: {n}
+% of all commits	% всех коммитов
+(redo) {r}	(повтор) {r}
++	+
++ Marker	+ Маркер
++ Selection	+ Выделение
+/	/
+0 dB	0 дБ
+0 frames	0 кадров
+0 samples	0 сэмплов
+0.5 seconds	0,5 с
+1 bar	1 такт
+1 foot	1 фут
+1 frame	1 кадр
+1 ms	1 мс
+1 msec	1 мс
+1 sample	1 сэмпл
+1 second	1 секунда
+1 subframe	1 подкадр
+1 track	1 дорожка
+1/16 note	1/16 ноты
+1/2 frame	1/2 кадра
+1/2 note	1/2 ноты
+1/32 note	1/32 ноты
+1/4 frame	1/4 кадра
+1/4 note	1/4 ноты
+1/64 note	1/64 ноты
+1/8 note	1/8 ноты
+10 ms	10 мс
+10 msec	10 мс
+10 samples	10 сэмплов
+100 ms	100 мс
+100 msec	100 мс
+100 samples	100 сэмплов
+1000 samples	1000 сэмплов
+10000 samples	10000 сэмплов
+16-bit	16 бит
+1st Order Ambisonics	Амбисоник 1-го порядка
+2 samples	2 сэмпла
+2.00 seconds	2,00 с
+24-bit	24 бита
+25 minutes	25 минут
+2nd Order Ambisonics	Амбисоник 2-го порядка
+3 Seconds	3 секунды
+30 frames	30 кадров
+32-bit float	32 бита float
+3rd Order Ambisonics	Амбисоник 3-го порядка
+4th Order Ambisonics	Амбисоник 4-го порядка
+5 frames	5 кадров
+5 minutes	5 минут
+5th Order Ambisonics	Амбисоник 5-го порядка
+6th Order Ambisonics	Амбисоник 6-го порядка
+7th Order Ambisonics	Амбисоник 7-го порядка
+<ALL>	<ВСЕ>
+<factory default>	<заводской>
+A bounce is already running	Сведение уже идёт
+A kept window stays open; the reusable one shows the next insert you click	Закреплённое окно остаётся открытым; в общем откроется следующая вставка
+AAF imported, with {n} recording(s) offline.	AAF импортирован, недоступных записей: {n}.
+AFL (After Fader Listen)	AFL (прослушивание после фейдера)
+AI Agents	ИИ-агенты
+ARA Plugins	Плагины ARA
+About	О программе
+About SoundCraft	О программе AI Звук
+Actions	Действия
+Activate HEAT	Включить HEAT
+Active audio ends at {seconds:.2} seconds	Звук заканчивается на {seconds:.2} с
+Active audio ends at {seconds} seconds	Звук заканчивается на {seconds} с
+Active plugin instances: {n}	Работает плагинов: {n}
+Active plugin instances: {plugins}	Работает плагинов: {plugins}
+Add	Добавить
+Add Automation Breakpoint	Добавить точку автоматизации
+Add Key Change...	Сменить тональность…
+Add MIDI Note	Добавить MIDI-ноту
+Add Media Folder…	Добавить папку с файлами…
+Add New Playlists	Добавить новые плейлисты
+Add Note	Добавить ноту
+Add a row below	Добавить строку ниже
+Add folder…	Добавить папку…
+Add for {format}	Добавить для {format}
+Additional Empty Bars in the Score Editor	Дополнительные пустые такты в редакторе партитуры
+Adds ±1 LSB triangular dither when writing 16- or 24-bit files. Leave it off when the master chain already dithers.	Добавляет дизеринг при записи 16 и 24 бит. Не нужен, если он уже есть на мастере.
+Adjusting Pinned Area Resizes Tracks	Изменение закреплённой области меняет высоту дорожек
+Advanced Meter Type Settings	Дополнительные настройки индикаторов
+Advanced Video Logging	Подробный журнал видео
+After Every Pass	После каждого прохода
+After Playback	После воспроизведения
+After Write Pass, Switch To	После прохода записи переключаться на
+All	Все
+All Automation	Вся автоматизация
+All Files	Все файлы
+All MIDI	Весь MIDI
+All MIDI Notes Off	Выключить все MIDI-ноты
+All Marker Rulers	Все линейки маркеров
+All audio clips checked	Все клипы проверены
+All audio clips have loaded media within source bounds.	У всех аудиоклипов звук загружен и в пределах исходных файлов.
+All devices	Все устройства
+All effects	Все эффекты
+All instruments	Все инструменты
+All plugins	Все плагины
+All — Summed	Все — сумма
+Allow Latch Prime in Stop	Разрешить подготовку Latch при остановке
+Alt	Alt
+Always	Всегда
+Always On	Всегда включено
+Always Use 32-bit	Всегда 32 бита
+Amp Attack	Амплитуда: атака
+Amp Decay	Амплитуда: спад
+Amp Release	Амплитуда: затухание
+Amp Sustain	Амплитуда: поддержка
+An insert can't go in the instrument slot: drop it on an insert slot	Эффект нельзя поставить в слот инструмента: перетащите в слот вставки
+An instrument goes only in another instrument track's instrument slot	Инструмент ставится только в слот инструмента другой дорожки
+An open-source digital audio workstation from the ArtCraft team.	Звуковая студия в браузере со встроенным помощником. Основана на открытом проекте AI Звук.
+Analyses the captured range on the selected tracks.	Анализирует захваченный участок на выделенных дорожках.
+Analyses the edit selection on the selected tracks.	Анализирует выделение на выбранных дорожках.
+Analyze	Анализ
+Analyze at most {minutes} minutes at a time.	Анализ — не больше {minutes} минут за раз.
+Anonymous Usage Data	Анонимная статистика
+Another memory location already has this number.	Маркер с таким номером уже есть.
+Another preset already uses this file name	Такое имя уже у другого пресета
+Appearance	Оформление
+Applies across the edit selection (constant: at the insertion point; scale: factor = end / start; stretch: factor = start / end).	Действует на выделенный участок (постоянно — в точке вставки).
+Applies to the selected MIDI clips (or those under the selection).	Применяется к выбранным MIDI-клипам (или к тем, что под выделением).
+Apply	Применить
+Apply to	Применить к
+Apply to selected tracks (Shift: selected clips)	Применить к выбранным дорожкам (Shift — к выбранным клипам)
+Arrange	Расположить
+Arrange Panel	Расположить панель
+Arrow keys move, Enter turns a step on or off, plus and minus change its velocity.	Стрелки — перемещение, Enter — включить шаг, плюс и минус — сила.
+Assign Send	Назначить посыл
+Assign to VCA	Назначить на VCA
+Asymmetry	Асимметрия
+At Bottom	Внизу
+At Insertion or Selection	В точке вставки или по выделению
+At Selection	По выделению
+At Transients	По транзиентам
+Attack	Атака
+Attribute preset	Пресет атрибутов
+Attributes	Атрибуты
+Audio	Звук
+Audio Device	Звуковое устройство
+Audio During Fast Forward and Rewind	Звук при перемотке
+Audio Engine Errors Stop All Linked Systems	Ошибка движка останавливает все связанные системы
+Audio Plug-in Manager	Диспетчер плагинов
+Audio Plug-in Manager...	Диспетчер плагинов…
+Audio Track	Аудиодорожка
+Audio Track Record Lock	Блокировка записи аудиодорожек
+Audio as MIDI	Звук как MIDI
+Audio files	Аудиофайлы
+Audio input: {cause}. {then}	Вход звука: {cause}. {then}
+Audio input: {what} {then}	Вход звука: {what} {then}
+Audio output: {cause} {then}	Выход звука: {cause} {then}
+Audio output: {cause}. {then}	Выход звука: {cause}. {then}
+Audio system	Звуковая система
+Audio...	Звук…
+Audio: {device}	Звук: {device}
+Audio: {}	Звук: {}
+AudioSuite	Обработка
+AudioSuite Process	Обработка клипов
+AudioSuite · {title}	Обработка · {title}
+Auto ({name})	Авто ({name})
+Auto Backup	Автоматическая резервная копия
+Auto Pan	Автопанорама
+Auto Rename...	Автопереименование…
+Auto Rename…	Автопереименование…
+Auto-Adjust Pinned Area for Tracks	Подстраивать область закреплённых дорожек
+Auto-Name Memory Locations when Playing	Автоназвания маркеров при воспроизведении
+Auto-Name Separated Clips	Автоназвания разрезанных клипов
+Auto-Spot Clips	Авторасстановка клипов
+Auto-Update Active Configuration	Автообновление активной конфигурации
+Auto-update configuration	Автообновление конфигурации
+Automatically Copy Files on Import	Копировать файлы при импорте
+Automatically Create Click Track in New Sessions	Создавать дорожку метронома в новых проектах
+Automatically Create Fades	Создавать фейды автоматически
+Automation	Автоматизация
+Automation Follows Edit	Автоматизация следует за правкой
+Automation Glide Time	Время плавного перехода автоматизации
+Automation Match Time	Время совпадения автоматизации
+Automation Mode	Режим автоматизации
+Automation mode	Режим автоматизации
+Automation mode for {name}	Автоматизация: {name}
+Automation mode for {}	Автоматизация: {}
+Autosave failed: {e}	Автосохранение не удалось: {e}
+Aux Input	AUX-вход
+BED	ОСНОВА
+BF-76	Компрессор (быстрый)
+BYPASSED	ОБХОД
+Back/Forward Amount	Шаг назад/вперёд
+Backup Every	Резервная копия каждые
+Bars per system	Тактов в строке
+Bars|Beats	Такты|доли
+Basics	Основное
+Beat Analysis	Анализ долей
+Big Counter	Большой счётчик
+Binary assets added	Добавлены двоичные ресурсы
+Binary assets removed	Удалённые бинарные ресурсы
+Bit Depth	Разрядность
+Bit depth	Разрядность
+Blank session	Пустой проект
+Blocks	Блоки
+Blue	Синий
+Bounce	Сведение
+Bounce Mix	Свести микс
+Bounce Mix...	Сведение…
+Bounce Mix…	Сведение…
+Bounce Stems...	Сведение по группам…
+Bounce cancelled	Сведение отменено
+Bounce...	Сведение…
+Bounced {name} (peak {peak} dBFS, {lufs} LUFS)	Готово: {name} (пик {peak} dBFS, {lufs} LUFS)
+Bounced {} (peak {:.1} dBFS, {:.1} LUFS)	Готово: {} (пик {:.1} dBFS, {:.1} LUFS)
+Bounces the edit selection, or the whole session when nothing is selected.	Сводит выделенный отрезок, а если ничего не выделено — весь проект.
+Bouncing {name}	Сведение: {name}
+Bouncing {path} ({percent}%)	Сведение: {path} ({percent}%)
+Bouncing {} ({:.0}%)	Сведение: {} ({:.0}%)
+Bring to Front	На передний план
+Brought {n} recording(s) online.	Найдено записей: {n}.
+Browse…	Обзор…
+Browse… isn't available on this page yet: type the folder's path.	Обзор здесь недоступен: введите путь к папке.
+Buffer size	Размер буфера
+Built-in	Встроенные
+Bus	Шина
+Bus name: {name}	Имя шины: {name}
+Busses	Шины
+Busses: {names}	Шины: {names}
+Bypass	Обход
+Bypass Insert	Обойти вставку
+Bypass Inserts	Обойти вставки
+C major	До мажор
+CLIPS	КЛИПЫ
+COMMENTS	КОММЕНТАРИИ
+Calibration Mode	Режим калибровки
+Calibration Reference Level	Опорный уровень калибровки
+Can't Redo	Нечего повторить
+Can't Undo	Нечего отменить
+Cancel	Отмена
+Cancel Zoom Toggle	Отменить переключение масштаба
+Cannot import: {}	Не удалось импортировать: {}
+Cannot record: {error}	Запись невозможна: {error}
+Cannot record: {err}	Запись невозможна: {err}
+Capture Selection	Захватить выделение
+Capture...	Захватить…
+Captured analysis range from {start} to {end} samples.	Захвачен участок с {start} по {end} сэмпл.
+Cascade	Каскадом
+Category & Manufacturer	Категория и производитель
+Center	По центру
+Center Playhead	Курсор по центру
+Change	Изменить
+Change Duration...	Изменить длительность…
+Change Edit to Match Timeline	Выделение по линейке времени
+Change Meter...	Изменить размер…
+Change Timeline to Match Edit	Линейка времени по выделению
+Change Track Width	Изменить ширину дорожки
+Change Velocity...	Изменить силу нажатия…
+Channel	Канал
+Channel Name	Имя канала
+Channel Strip	Канальная линейка
+Channel format	Формат канала
+Check for Updates	Проверить обновления
+Check for Updates…	Проверить обновления…
+Check the audio device, then use Reconnect audio device in Setup › Playback Engine.	Проверьте звуковое устройство и выберите «Переподключить устройство» в Установка › Звуковой движок.
+Check the disk, then record again.	Проверьте диск и запишите ещё раз.
+Checks loaded media only, not files on disk, signal levels, plugins or routing.	Проверяет только загруженный звук — не файлы на диске, уровни, плагины и маршрутизацию.
+Chord Symbols	Аккорды
+Chords	Аккорды
+Chorus	Хорус
+Classic	Классический
+Clear	Очистить
+Clear All Clip Indicators	Сбросить все индикаторы перегрузки
+Clear All Mutes	Снять все Mute
+Clear All Solos	Снять все Solo
+Clear Automation	Очистить автоматизацию
+Clear Clips	Удалить клипы
+Clear Impulse Response	Убрать импульс
+Clear Recent	Очистить список
+Clear Room Tone	Очистить фон помещения
+Clear Sampler Sample	Убрать сэмпл из сэмплера
+Clear Special	Особая очистка
+Clear Trim Automation	Очистить автоматизацию Trim
+Clear…	Очистить…
+Click	Метроном
+Click a take (or the selection) to promote it to the main playlist	Щёлкните дубль (или выделение), чтобы перенести его в основной плейлист
+Click keys to step-enter notes into the selected MIDI clip at the insertion point.	Нажимайте клавиши, чтобы пошагово вводить ноты в выбранный MIDI-клип в точке вставки.
+Click to add a MIDI clip to {name} at the insertion point.	Щёлкните, чтобы добавить MIDI-клип на «{name}» в точке вставки.
+Click to change or remove the send · drag to move it · {alt}drag to copy it	Щёлкните, чтобы изменить или убрать посыл · тяните — переместить · {alt}тяните — скопировать
+Click to choose a plugin. Right-click for the quick menu. {many}	Щёлкните, чтобы выбрать плагин. Правая кнопка — быстрое меню. {many}
+Click to replace the plugin	Щёлкните, чтобы заменить плагин
+Click to select, double-click to insert with this preset	Щёлкните, чтобы выбрать; дважды — вставить с этим пресетом
+Click/Countoff...	Метроном и счёт…
+Click: open instrument · right-click: change	Щелчок — открыть инструмент · правый щелчок — сменить
+Click: open instrument · right-click: change · drag to another instrument track to move it · {alt}drag to copy it	Щелчок — открыть инструмент · правая кнопка — сменить · тяните на другую дорожку — переместить · {alt}тяните — скопировать
+Clip	Клип
+Clip Auto Fade In/Out Length	Длина автофейдов клипа
+Clip Color	Цвет клипа
+Clip Effects	Эффекты клипа
+Clip Effects Status	Состояние эффектов клипа
+Clip Gain	Усиление клипа
+Clip Gain Info	Сведения об усилении клипа
+Clip Gain Line	Линия усиления клипа
+Clip Gain Nudge Value	Шаг усиления клипа
+Clip Groups...	Группы клипов…
+Clip Indication	Индикация перегрузки
+Clip List	Список клипов
+Clip List Selection Follows Edit Selection	Выбор в списке клипов следует за выделением
+Clip Looping	Зацикливание клипа
+Clip effects gain (dB)	Усиление эффектов клипа (дБ)
+Clip end pad ms	Запас в конце клипа, мс
+Clip start pad ms	Запас в начале клипа, мс
+Clipped: click to clear the clip lights	Перегруз: щёлкните, чтобы сбросить индикаторы
+Clips	Клипы
+Clips cannot be set to no color yet; they are unchanged	Снять цвет с клипов пока нельзя
+Clips retain all available audio before and after each edit.	Клипы сохраняют весь звук до и после каждой склейки.
+Clips/Markers	Клипы/маркеры
+Clips/Markers is available only for Grid	«Клипы/маркеры» доступны только для сетки
+Close	Закрыть
+Close All Workspaces	Закрыть все рабочие области
+Close Plugin Editor	Закрыть окно плагина
+Close Session	Закрыть проект
+Close Window	Закрыть окно
+Close folder	Закрыть папку
+Close “{name}” without saving?	Закрыть «{name}» без сохранения?
+Close “{name}” without saving? Your changes will be lost.	Закрыть «{name}» без сохранения? Изменения будут потеряны.
+Closed Hat Decay	Закрытый хэт: спад
+Cloud Storage Services	Облачные хранилища
+Cmd	Cmd
+Coalesce Clip Gain to Volume Automation	Перенести усиление клипа в автоматизацию громкости
+Coalesce Pan Guide Automation	Свести направляющую автоматизацию панорамы
+Coalesce Trim Automation	Свести автоматизацию Trim
+Coalesce Volume Automation to Clip Gain	Перенести автоматизацию громкости в усиление клипа
+Collaboration	Совместная работа
+Collapsed folder. Clips play at these times. {times}	Папка свёрнута. Клипы звучат здесь: {times}
+Collapsed folder. No clips in view.	Папка свёрнута. Клипов не видно.
+Collapsed folder. No clips on the active playlists.	Папка свёрнута. В активных плейлистах нет клипов.
+Color	Цвет
+Color Palette	Палитра цветов
+Color {column}, row {row}	Цвет {column}, ряд {row}
+Columns beside the track headers: inserts, sends, I/O…	Колонки рядом с заголовками дорожек: вставки, посылы, входы и выходы…
+Commands Keyboard Focus (single-key editing)	Команды одной клавишей
+Comments	Комментарии
+Comments for {}	Комментарии: {}
+Commit	Применить
+Commit...	Зафиксировать…
+Commits	Коммиты
+Comp	Компрессор
+Comp Attack	Компрессор: атака
+Comp Makeup	Компрессор: компенсация
+Comp Ratio	Компрессор: степень
+Comp Release	Компрессор: затухание
+Comp Thresh	Компрессор: порог
+Company	Компания
+Compensate Hardware Inputs	Компенсировать аппаратные входы
+Compensate Side Chains	Компенсировать сайдчейны
+Composer	Композитор
+Composite Playlist	Составной плейлист
+Compressor/Limiter	Компрессор/лимитер
+Compressor/Limiter Only	Только компрессор/лимитер
+Configuration {n}	Конфигурация {n}
+Configurations	Конфигурации
+Conform to Tempo	Подогнать к темпу
+Consolidate	Объединить
+Constant...	Постоянно…
+Continuous	Непрерывно
+Contributors	Участники
+Control-click to toggle Loop Playback when stopped	Ctrl+щелчок — воспроизведение по кругу
+Controllers	Контроллеры
+Convert Aux to Routing Folder	Преобразовать AUX в папку маршрутизации
+Convert Clip Gain to Volume Automation	Преобразовать усиление клипа в автоматизацию громкости
+Convert Copied Files to Session Format	Преобразовывать копируемые файлы в формат проекта
+Convert Imported WAV Files to Broadcast Wave	Преобразовывать импортируемые WAV в Broadcast Wave
+Convert Volume Automation to Clip Gain	Преобразовать автоматизацию громкости в усиление клипа
+Copied 1 clip	Скопирован 1 клип
+Copied the send to {place}	Посыл скопирован: {place}
+Copied {name} to {place}	{name} скопирован: {place}
+Copied {n} clips	Скопировано клипов: {n}
+Copy	Копировать
+Copy Selection to...	Копировать выделение в…
+Copy Special	Особое копирование
+Copy to Send...	Копировать в посыл…
+Copy/Move Indicators	Индикаторы копирования/перемещения
+Could not delete the preset: {e}	Не удалось удалить пресет: {e}
+Could not load the preset	Не удалось загрузить пресет
+Could not open {path}: {e}	Не удалось открыть {path}: {e}
+Could not rename the preset: {e}	Не удалось переименовать пресет: {e}
+Could not save the preset	Не удалось сохранить пресет
+Could not save the preset: {e}	Не удалось сохранить пресет: {e}
+Couldn't load the file: {reason}	Не удалось загрузить файл: {reason}
+Couldn't recover “{name}”: {error}	Не удалось восстановить «{name}»: {error}
+Couldn't recover “{name}”: {e}	Не удалось восстановить «{name}»: {e}
+Count Off	Отсчёт
+Counters	Счётчики
+Create	Создать
+Create Click Track	Создать дорожку метронома
+Create Group	Создать группу
+Create New Playlists when Loop Recording	Новые плейлисты при записи по кругу
+Create up to 128 tracks at a time.	Можно создать до 128 дорожек за раз.
+Create...	Создать…
+Ctrl	Ctrl
+Current Feet+Frames Position...	Текущая позиция в футах и кадрах…
+Current Session Fold Down	Сведение многоканального звука в проекте
+Current Time	Текущее время
+Current Timecode Position...	Текущая позиция таймкода…
+Current color	Текущий цвет
+Current color {code}	Текущий цвет {code}
+Current color: nothing selected	Цвет: ничего не выделено
+Curve	Кривая
+Cut	Вырезать
+Cut Special	Особое вырезание
+Cut Time...	Вырезать время…
+Cutoff	Срез
+Cymbal Decay	Тарелка: спад
+D-Verb	Реверберация комнаты
+DC Offset Removal	Удаление постоянной составляющей
+DESTINATION	НАЗНАЧЕНИЕ
+DSP Management	Управление DSP
+Dark	Тёмная
+Dashboard...	Стартовое окно…
+Data Collection and Personalization	Сбор данных и персонализация
+De-Esser	Де-эссер
+Decay	Затухание
+Decrease Track Height	Уменьшить высоту дорожки
+Default	По умолчанию
+Default ({default})	По умолчанию ({default})
+Default Clip Color Coding	Цвета клипов по умолчанию
+Default Crossfade	Кроссфейд по умолчанию
+Default Dynamics	Динамика по умолчанию
+Default Dynamics Insert Slot	Слот динамики по умолчанию
+Default EQ	Эквалайзер по умолчанию
+Default EQ Insert Slot	Слот эквалайзера по умолчанию
+Default Fade In	Фейд-ин по умолчанию
+Default Fade Out	Фейд-аут по умолчанию
+Default Input Gain	Входное усиление по умолчанию
+Default Plugin	Плагин по умолчанию
+Default Settings	Настройки по умолчанию
+Default Track Color Coding	Цвета дорожек по умолчанию
+Degree of Thinning	Степень прореживания
+Delay	Задержка
+Delay Compensation	Компенсация задержки
+Delay after Play Command	Задержка после пуска
+Delay compensation	Компенсация задержки
+Delete	Удалить
+Delete Group	Удалить группу
+Delete Memory Location	Удалить маркер
+Delete Notes	Удалить ноты
+Delete Unused Playlists	Удалить неиспользуемые плейлисты
+Delete Unused...	Удалить неиспользуемые…
+Delete marker	Удалить маркер
+Delete note	Удалить ноту
+Delete the track \"{name}\"?	Удалить дорожку «{name}»?
+Delete {n} tracks ({names})?	Удалить дорожки, {n} ({names})?
+Demo session	Демопроект
+Depth	Глубина
+Deselect All	Снять выделение
+Designate as Target Playlist	Сделать целевым плейлистом
+Desktop Drag-and-Drop Conforms to Session Tempo	Перетащенные файлы подстраиваются под темп
+Destructive Record	Запись с заменой
+Detailed Tool Tips	Подробные подсказки
+Device default	Как в устройстве
+Device default ({} samples)	По умолчанию ({} сэмпл.)
+Diffusion	Диффузионный
+Direct Gain	Прямой: усиление
+Direct Solo	Прямой: соло
+Disable	Выключить
+Disabled While Looping	Не работает при зацикливании
+Discard	Отбросить
+Disk Allocation...	Размещение на диске…
+Disk Usage	Использование дисков
+Display	Вид
+Display Events as Modified by Real-Time Properties	Показывать события с учётом свойств реального времени
+Display Waveforms in Low Resolution While Loading	Показывать волны грубо, пока они загружаются
+Display name	Отображаемое имя
+Display on All Channels	Показывать на всех каналах
+Dither	Дизеринг
+Dither (TPDF)	Дизеринг (TPDF)
+Divergence (0 = point source)	Расхождение (0 — точечный источник)
+Do Not Convert Sample Rate on Import	Не менять частоту при импорте
+Docked MIDI Editor	Встроенный MIDI-редактор
+Don't Save	Не сохранять
+Done: {action}	Готово: {action}
+Dotted	С точкой
+Double Edit	Удвоить выделение
+Double-Click Selects Automation Breakpoints	Двойной щелчок выделяет точки автоматизации
+Double-Clicking a MIDI Clip Opens	Двойной щелчок по MIDI-клипу открывает
+Double-Clicking an Audio Clip Opens	Двойной щелчок по аудиоклипу открывает
+Double-click to import audio/MIDI at the insertion point or open a session.	Двойной щелчок — импорт звука или MIDI в точку вставки или открытие проекта.
+Download failed: {}	Не удалось скачать: {}
+Drag to change the tempo (Shift: fine steps), or click to type it	Тяните, чтобы изменить темп (Shift — мелкий шаг), или щёлкните, чтобы ввести
+Draw	Рисование
+Drive	Перегруз
+Drop an audio file here	Перетащите сюда аудиофайл
+Drop an audio file on this window	Перетащите аудиофайл в это окно
+Drop an impulse response here	Перетащите импульс сюда
+Dropped Video Frame Indicator	Индикатор пропущенных кадров
+Drum Synth	Синтезатор ударных
+Drums	Ударные
+Dual-licensed MIT OR Apache-2.0. Made with Rust and egui.	Лицензия MIT или Apache-2.0.
+Duplicate	Дублировать
+Duplicate Playlist	Дублировать плейлист
+Duplicate and Extend Edit	Дублировать и расширить выделение
+Duplicate of Main Playlist	Копия основного плейлиста
+Duplicate...	Дублировать…
+Duplicate…	Дублировать…
+Duration	Длительность
+Duration %	Длительность, %
+Dyn3 Compressor/Limiter	Компрессор/лимитер
+Dyn3 De-Esser	Де-эссер
+Dyn3 Expander/Gate	Экспандер/гейт
+Dynamic Transport	Динамический транспорт
+Dynamic Transport Follows Selection During Playback	Воспроизведение следует за выделением
+Dynamics	Динамика
+EQ	Эквалайзер
+EQ 1-Band	Эквалайзер, 1 полоса
+EQ 7-Band	Эквалайзер, 7 полос
+EQ Curve	Кривая эквалайзера
+EQ3 1-Band	Эквалайзер, 1 полоса
+EQ3 7-Band	Эквалайзер, 7 полос
+Edit	Правка
+Edit Lock/Unlock	Запретить/разрешить правку
+Edit Memory Location	Изменить маркер
+Edit Mode	Режим правки
+Edit Note	Изменить ноту
+Edit Parameters…	Параметры…
+Edit Selection Follows Clip List Selection	Выделение следует за выбором в списке клипов
+Edit Tool	Инструмент правки
+Edit Window Default Length	Длина окна правки по умолчанию
+Edit Window Follows Selection	Окно правки следует за выделением
+Edit Window Scrolling	Прокрутка окна правки
+Edit Window Views	Вид окна правки
+Edit group	Группа правки
+Edit/Tool Mode Keyboard Lock	Блокировка клавиш режимов
+Editing	Правка
+Effect	Эффект
+Effects	Эффекты
+Elastic Audio	Эластичный звук
+Elastic Properties	Свойства эластичности
+Elevation (height speakers)	Высота (верхние громкоговорители)
+Eleven Lite	Сатуратор
+Enable	Включить
+Enable Automation in Record	Включить автоматизацию при записи
+Enable GPU Processing	Обработка на видеокарте
+Enable Media Catalog	Включить каталог файлов
+Enable Session File Auto Backup	Автоматические резервные копии проекта
+Enabled parameters	Включённые параметры
+End	Конец
+End tempo (BPM)	Конечный темп (BPM)
+End to Fill Selection	Конец до заполнения выделения
+End to Insertion	Конец до точки вставки
+English	Английский
+Enter a start and an end in samples, with the end after the start.	Введите начало и конец в сэмплах; конец — после начала.
+Equal Power	Равная мощность
+Erase	Стереть
+Event	Событие
+Expanded	Развёрнуто
+Expanded Sends	Развёрнутые посылы
+Expanded folder. Clips are shown on their tracks.	Папка развёрнута. Клипы показаны на своих дорожках.
+Expander/Gate	Экспандер/гейт
+Expander/Gate Only	Только экспандер/гейт
+Exponential	Экспоненциальная
+Export	Экспорт
+Export Clip Groups...	Экспорт групп клипов…
+Export Clips as Files...	Экспорт клипов в файлы…
+Export — MIDI	Экспорт — MIDI
+Export — MusicXML	Экспорт — MusicXML
+Export — Selected Tracks as New Session	Экспорт — выделенные дорожки в новый проект
+Exported {} clip(s) to {}	Экспортировано клипов: {} в {}
+Extend	Расширить
+Extend Edit Down	Расширить выделение вниз
+Extend Edit Down to Members	Расширить выделение вниз на участников
+Extend Edit Selection To Marker Lane Above	Расширить выделение на линейку маркеров выше
+Extend Edit Selection To Marker Lane Below	Расширить выделение на линейку маркеров ниже
+Extend Edit Up	Расширить выделение вверх
+Extend Edit Up to Members	Расширить выделение вверх на участников
+External Timecode Offset...	Смещение внешнего тайм-кода…
+Extract	Извлечь
+Extract Chords from Selection	Извлечь аккорды из выделения
+Extract MIDI to New Track	Извлечь MIDI на новую дорожку
+Factory Default	Заводские настройки
+Fade to End	Фейд до конца
+Fade to Start	Фейд от начала
+Fades	Фейды
+Failed {count}	С ошибкой: {count}
+Failed: {reason}	Не удалось: {reason}
+Fast Forward	Перемотка вперёд
+Favorite	Избранное
+Favorites	Избранное
+Favorites and hidden plugins are kept for this run only.	Избранное и скрытые плагины — до перезагрузки страницы.
+Feedback	Обратная связь
+Feet+Frames	Футы+кадры
+File	Файл
+File — Print Score	Файл — печать нот
+File — Save As Template	Файл — сохранить как шаблон
+Fill Gaps with Room Tone	Заполнить паузы фоном
+Fill Window With Session	Весь проект в окне
+Fill window with session (Alt+A)	Весь проект в окне (Alt+A)
+Fills the selection on the selected tracks with a new clip.	Заполняет выделение на выбранных дорожках новым клипом.
+Filter Attack	Фильтр: атака
+Filter Decay	Фильтр: спад
+Filter Env	Огибающая фильтра
+Filter Release	Фильтр: затухание
+Filter Sustain	Фильтр: поддержка
+Find identified recordings in folders on this computer when they aren't where a session saved them.	Искать записи в папках компьютера, если их нет на прежнем месте.
+Fine Tune	Точная настройка
+Finish or cancel the bounce first	Сначала дождитесь окончания сведения или отмените его
+First	Первый
+First clip: {name}	Первый клип: {name}
+First clip: {}	Первый клип: {}
+First commit	Первый коммит
+Fit To	Вписать
+Fit to Window	Вписать в окно
+Flanger	Флэнжер
+Flatten	Объединить
+Flatten Performance...	Закрепить исполнение…
+Folder Lines	Линии папок
+Folder path	Путь к папке
+Folder to scan	Папка для проверки
+Follow Session Settings	Как в настройках проекта
+Format	Формат
+Format Time	Формат времени
+Format off	Формат выключен
+Found {n} recording(s) in the Media Folders.	Найдено записей: {n}.
+Freeze	Заморозить
+French	Французский
+Freq	Частота
+FreqShft	Сдвиг частоты
+Frequency	Частота
+Frequency Shifter	Сдвиг частоты
+Frequency response	Частотная характеристика
+From {start} to {end}.	С {start} по {end}.
+Full browser	Полный список
+Function Tool Tips	Подсказки
+G major	Соль мажор
+GRID	СЕТКА
+GROUPS	ГРУППЫ
+Gain	Усиление
+Gain Reduction Meter Type	Тип индикатора подавления
+Gate	Гейт
+Gate Range	Гейт: глубина
+Gate Release	Гейт: затухание
+Gate Thresh	Гейт: порог
+General Color	Общий цвет
+Get Info...	Сведения…
+Glide	Глайд
+Glide Pan Only	Плавно только панораму
+Glide to All Enabled	Плавно для всех включённых
+Glide to Current	Плавно к текущему
+Global MIDI Playback Offset	Общий сдвиг воспроизведения MIDI
+Go to End	В конец
+Go to End (End)	В конец (End)
+Go to Next Marker	К следующему маркеру
+Go to Previous Marker	К предыдущему маркеру
+Grabber	Захват
+Green	Зелёный
+Grid	Сетка
+Grid Value	Шаг сетки
+Grid mode ({fkey}; again for Relative); Shift-click: Snap to Grid in the other modes	Режим «Сетка» ({fkey}; ещё раз — относительная); Shift+щелчок — привязка в других режимах
+Grid mode always snaps	В режиме сетки привязка всегда включена
+Grid view	Вид сеткой
+Grid: {value}	Сетка: {value}
+Group	Группа
+Group attributes	Атрибуты группы
+Group by	Группировать
+Group for {}	Группа: {}
+Group...	Группа…
+HF Damping	Гашение высоких
+HF Freq	ВЧ: частота
+HF Gain	ВЧ: усиление
+HP Freq	Частота ФВЧ
+HPF	ФВЧ
+HPF Freq	Частота ФВЧ
+HPF Slope	Крутизна ФВЧ
+Half-Speed Playback	Воспроизведение вполовину скорости
+Halve Edit	Уменьшить выделение вдвое
+Handle Length	Длина запаса
+Hardware...	Оборудование…
+Harmonic	Гармоники
+Heal Separation	Склеить разрез
+Hidden	Скрытые
+Hidden {count}	Скрытые: {count}
+Hide	Скрыть
+Hide All Floating Windows	Скрыть все плавающие окна
+Hide Track	Скрыть дорожку
+Hide Tracks in Group	Скрыть дорожки группы
+Hide automation	Скрыть автоматизацию
+Hide {plugin}	Скрыть {plugin}
+High	Высокое
+High Freq	Высокие: частота
+High Gain	Высокие: усиление
+Highest	Самое высокое
+Highest Key	Верхняя клавиша
+Highest Velocity	Максимальная сила
+Hold	Удержание
+Hold Color	Удерживать цвет
+Hold {selected} while choosing a plugin to insert it on the selected tracks, {all} on all tracks	С {selected} плагин вставится на выделенные дорожки, с {all} — на все
+Horizontal Zoom	Масштаб по горизонтали
+Hz	Гц
+I / O	ВХ / ВЫХ
+I/O	Входы и выходы
+I/O Setup	Входы и выходы
+I/O...	Входы и выходы…
+INSERTS A-E	ВСТАВКИ A–E
+INSERTS F-J	ВСТАВКИ F–J
+INST	ИНСТР
+INSTRUMENT	ИНСТРУМЕНТ
+Identify Beat...	Определить долю…
+Identify Sync Point	Задать точку синхронизации
+Identify beat bars	Определить такты
+Ignore Track Arming	Не учитывать готовность к записи
+Import	Импорт
+Import Audio	Импорт звука
+Import MIDI	Импорт MIDI
+Import cancelled	Импорт отменён
+Import — Clip Groups	Импорт — группы клипов
+Import — Session Data	Импорт — данные проекта
+Import — Video	Импорт — видео
+Imported {name}	Импортирован файл «{name}»
+Importing {name}{more}	Импорт: {name}{more}
+In 1-{}	Вх 1-{}
+In folder {}	В папке {}
+In folder {}, inside {}	В папке {}, внутри {}
+In the quick menu, hold {selected} while choosing a plugin to insert it on the selected tracks, {all} on all tracks	В быстром меню с {selected} плагин вставится на выделенные дорожки, с {all} — на все
+In {}	Вход {}
+Include Control Changes in Undo Queue	Отменять и движения регуляторов
+Includes alternate takes and muted clips. Refresh after editing.	Включая другие дубли и заглушённые клипы. После правки обновите.
+Increase Track Height	Увеличить высоту дорожки
+Infinite	Бесконечно
+Input	Вход
+Input Monitoring	Прослушивание входа
+Input Quantize...	Квантование входа…
+Input Trim	Входное усиление
+Input device	Устройство ввода
+Input for {name}	Вход: {name}
+Input for {}	Вход: {}
+Input monitoring	Прослушивание входа
+Input monitoring for {}	Мониторинг входа: {}
+Input trim (dB)	Входное усиление (дБ)
+Insert	Вставка
+Insert Plugin	Вставить плагин
+Insert Silence	Вставить тишину
+Insert Time...	Вставить время…
+Insert on {track}	Вставить на «{track}»
+Insert {letter}	Вставка {letter}
+Insert {letter}: {plugin}	Вставка {letter}: {plugin}
+Insert {slot} is no longer empty: a pick goes on the selected track	Слот {slot} уже занят: плагин встанет на выделенную дорожку
+Insert {slot} is no longer empty: pick another slot	Слот {slot} уже занят: выберите другой
+Insert {slot} {param}	Вставка {slot}: {param}
+Insert {} bypass	Вставка {}: в обход
+Insert {} controls	Вставка {}: регуляторы
+Insert {} for {}	Вставка {}: {}
+Inserted {plugin} on 1 track	{plugin} вставлен на 1 дорожку
+Inserted {plugin} on {n} tracks	{plugin} вставлен на дорожки: {n}
+Insertion Follows Playback	Точка вставки следует за воспроизведением
+Inserts A-E	Вставки A–E
+Inserts F-J	Вставки F–J
+Inspect Clip	Сведения о клипе
+Inspect Session	Сведения о проекте
+Inspect Track	Сведения о дорожке
+Instrument	Инструмент
+Instrument Track	Дорожка инструмента
+Instrument for {}	Инструмент: {}
+Instruments	Инструменты
+Integration Time	Время интеграции
+Interface scale	Масштаб интерфейса
+Invert	Инвертировать
+Inverted mute on 1 clip	Переключён звук 1 клипа
+Inverted mute on {count} clips	Переключён звук клипов: {count}
+It is used by {users}	Используют: {users}
+Join us on Discord	Мы в Discord
+Keep Most Recent Session Backups	Хранить последних резервных копий
+Keep the chosen color marked while the selection changes	Не снимать выбранный цвет при смене выделения
+Keep this window	Оставить это окно
+Key	Тональность
+Key Signature	Ключевые знаки
+Key Signature Staff	Линейка тональностей
+Key Tracking	Следование за клавишей
+Keyboard Focus	Фокус клавиатуры
+Keyboard Shortcuts	Сочетания клавиш
+Keyboard Shortcuts...	Сочетания клавиш…
+Kick Decay	Бочка: спад
+Kick Tune	Бочка: высота
+Knee	Перегиб
+LF Freq	НЧ: частота
+LF Gain	НЧ: усиление
+LP Freq	Частота ФНЧ
+LPF	ФНЧ
+LPF Freq	Частота ФНЧ
+LPF Slope	Крутизна ФНЧ
+Language	Язык
+Last	Последний
+Last commit	Последний коммит
+Latch	Latch
+Layered Editing	Правка слоями
+Learn	Обучить
+Legato	Легато
+Length	Длина
+Length ratio	Коэффициент длины
+Let AI agents use this window	Разрешить ИИ-агентам работать в этом окне
+Level	Уровень
+Levels of Undo	Уровней отмены
+Light	Светлая
+Line delta	Разница строк
+Linear	Линейная
+Linear...	Линейно…
+Lines +/−	Строки +/−
+Lines added	Добавлено строк
+Lines deleted	Удалено строк
+Link	Ссылка
+Link Timeline and Edit Selection	Связать линейку времени и выделение
+Link Track and Edit Selection	Связать выбор дорожек и выделение
+Link to Tempo	Связать с темпом
+Link to the file instead of copying it	Связать с файлом, а не копировать
+Link {name}	Связать «{name}»
+Linked Media	Связанные файлы
+Linked Media ({n} offline)	Связанные файлы (недоступно: {n})
+Linked {name}	Связан «{name}»
+List CLAP Plugins	Список плагинов CLAP
+List Commands	Список команд
+List MIDI Notes	Список MIDI-нот
+List Plugins	Список плагинов
+List VST3 Plugins	Список плагинов VST3
+List view	Вид списком
+Listen	Слушать
+Live Peak	Пик
+Live RMS	RMS
+Lo-Fi	Понижение качества
+Load Impulse Response…	Загрузить импульс…
+Load Sampler Sample	Загрузить сэмпл в сэмплер
+Load Sample…	Загрузить сэмпл…
+Load Track Preset	Загрузить пресет дорожки
+Load and edit sounds in the plugin's own editor.	Загружайте и правьте звуки в собственном окне плагина.
+Loading SoundCraft…	Загрузка AI Звук…
+Locate	Перейти
+Location	Расположение
+Logarithmic	Логарифмическая
+Logging	Журнал
+Lookahead	Опережение
+Loop End	Конец цикла
+Loop Length	Длина цикла
+Loop Playback	Воспроизведение по кругу
+Loop Playback (Cmd+Shift+L)	Воспроизведение по кругу (Ctrl+Shift+L)
+Loop Rec	Запись по кругу
+Loop Record	Запись по кругу
+Loop Start	Начало цикла
+Loop Until End of Session or Next Clip	Повторять до конца проекта или следующего клипа
+Loop-recorded {} take(s)	Записано дублей в цикле: {}
+Loop...	Зациклить…
+Low Cut	Срез низких
+Low Freq	Низкие: частота
+Low Gain	Низкие: усиление
+Low Latency Monitoring	Прослушивание с малой задержкой
+Lower Dock	Нижняя панель
+Lower Gain	Низ: усиление
+Lower Solo	Низ: соло
+Lowest Key	Нижняя клавиша
+Lowest Velocity	Минимальная сила
+MEMORY LOCATIONS	МАРКЕРЫ
+MF Freq	СЧ: частота
+MF Gain	СЧ: усиление
+MIDI Beat Clock...	MIDI-синхронизация…
+MIDI Controls	Управление MIDI
+MIDI EDITOR	MIDI-РЕДАКТОР
+MIDI Editor	MIDI-редактор
+MIDI Editors	MIDI-редакторы
+MIDI Editors to Back	Редакторы MIDI на задний план
+MIDI Editors to Front	Редакторы MIDI на передний план
+MIDI Event List	Список MIDI-событий
+MIDI Input Devices...	Входные MIDI-устройства…
+MIDI Input Filter changed. Reopen it to edit the current settings.	Фильтр MIDI-входа изменился. Откройте его заново.
+MIDI Input Filter...	Фильтр MIDI-входа…
+MIDI Keyboard	MIDI-клавиатура
+MIDI Merge	MIDI: наложение
+MIDI Note Color Shows Velocity	Цвет ноты показывает силу
+MIDI Notes and Controllers	Ноты и контроллеры MIDI
+MIDI Operations	Операции MIDI
+MIDI Operations Window	Окно операций MIDI
+MIDI Real-Time Properties	Свойства MIDI в реальном времени
+MIDI Studio...	MIDI-студия…
+MIDI Timecode	MIDI-тайм-код
+MIDI Track	MIDI-дорожка
+MIDI Track Offsets	Сдвиги MIDI-дорожек
+MIDI in: all	MIDI-вход: все
+MIDI input	MIDI-вход
+MIDI input was dropped during the take: it is incomplete, and notes held at that point end there	MIDI-вход пропал во время записи: дубль неполный
+MIDI...	MIDI…
+Machine Track Arming Profiles...	Профили записи на дорожки…
+Main Counter	Главный счётчик
+Main Output Format	Формат главного выхода
+Main output	Главный выход
+Main output: {format}	Главный выход: {format}
+Main output: {}	Главный выход: {}
+Make Active	Сделать активным
+Make Inactive	Сделать неактивной
+Makers	Разработчики
+Makeup	Компенсация
+Manually	Вручную
+Marker	Маркер
+Marker Colors	Цвета маркеров
+Marker Controls	Управление маркерами
+Marker Displays	Отображение маркеров
+Marker Target Follows First Selected Track	Цель маркера — первая выбранная дорожка
+Markers	Маркеры
+Markers 2	Маркеры 2
+Markers 3	Маркеры 3
+Markers 4	Маркеры 4
+Markers 5	Маркеры 5
+Markers Follow Edit	Маркеры следуют за правкой
+Master Fader	Главный фейдер
+Master Meters	Индикаторы мастера
+Max	Макс.
+Maxim	Максимайзер
+Maximizer	Максимайзер
+Media Folders	Папки с файлами
+Melodyne	Внешний редактор нот
+Memory Locations	Маркеры
+Merge MIDI	Объединить MIDI
+Merge Markers	Объединить маркеры
+Merged PRs	Принятые PR
+Messages	Сообщения
+Metadata Inspector	Метаданные
+Meter	Размер
+Meter Type	Тип индикатора
+Meter denominator	Знаменатель размера
+Meter numerator	Числитель размера
+Metering	Индикация
+Meters and Faders	Индикаторы и фейдеры
+Mic Preamps	Микрофонные предусилители
+Mid Freq	Средние: частота
+Mid Gain	Средние: усиление
+Mid Q	Средние: добротность
+Middle C	Нота до первой октавы
+Min strip duration ms	Мин. длина паузы, мс
+Min:Secs	Мин:Сек
+Minimal	Минимум
+Mirrored MIDI Editing	Зеркальная правка MIDI
+Miscellaneous	Разное
+Mix	Микшер
+Mix Window Follows Selection	Окно микшера следует за выделением
+Mix Window View	Вид окна микшера
+Mix Window Views	Вид окна микшера
+Mix group	Группа микшера
+Mix in Separate Window	Микшер в отдельном окне
+Mixing	Сведение
+Mod Delay	Задержка с модуляцией
+Mod Delay III	Задержка с модуляцией
+Mod Depth	Модуляция: глубина
+Mod Rate	Модуляция: скорость
+Mod Source	Источник модуляции
+Mode	Режим
+Model	Модель
+Models	Модели
+Modern	Современный
+Modify Group	Изменить группу
+Modify Group…	Изменить группу…
+Modulation	Модуляция
+Momentary	Пока нажато
+Mono	Моно
+Mouse Wheel Scrolling Snaps to Track	Прокрутка колесом — по дорожкам
+Move Clips	Переместить клипы
+Move Edit Left	Сдвинуть выделение влево
+Move Edit Right	Сдвинуть выделение вправо
+Move Edit Selection To Marker Lane Above	Перенести выделение на линейку маркеров выше
+Move Edit Selection To Marker Lane Below	Перенести выделение на линейку маркеров ниже
+Move Insert	Переместить вставку
+Move Notes	Переместить ноты
+Move Selection to...	Переместить выделение в…
+Move Song Start...	Переместить начало песни…
+Move Track	Переместить дорожку
+Move to	Переместить в
+Move to Folder	Переместить в папку
+Move to New Folder...	В новую папку…
+Moved 1 clip	Перемещён 1 клип
+Moved the send to {place}	Посыл перемещён: {place}
+Moved {name} to {place}	{name} → {place}
+Moved {n} clips	Перемещено клипов: {n}
+Movies	Видео
+MusicXML...	MusicXML…
+Mute	Заглушить
+Mute Sends	Заглушить посылы
+Mute for {}	Выключить звук: {}
+Mute send	Заглушить посыл
+NEW	НОВОЕ
+Name	Имя
+Name (A–Z)	По имени (А–Я)
+Name Dialog	Окно имени
+Name:	Имя:
+Narrow Mix	Узкий микшер
+Never	Никогда
+New	Создать
+New Bus	Новая шина
+New Configuration	Новая конфигурация
+New Configuration...	Новая конфигурация…
+New Configuration…	Новая конфигурация…
+New Group…	Новая группа…
+New Group… ({})	Новая группа… ({})
+New MIDI Clip	Новый MIDI-клип
+New Memory Location	Новый маркер
+New Playlist	Новый плейлист
+New Session	Новый проект
+New Session Fold Down	Сведение каналов нового проекта
+New Tracks	Новые дорожки
+New Tracks…	Новые дорожки…
+New Tracks… ({})	Новые дорожки… ({})
+New Workspace	Новая рабочая область
+New clips are named {a}, {b} and so on.	Новые клипы: {a}, {b} и так далее.
+New name	Новое имя
+New {count}	Новые: {count}
+New...	Создать…
+Next	Далее
+Next page	Следующая страница
+Next steps	Следующие шаги
+No Audio Units found	Плагины Audio Unit не найдены
+No CLAP plugins found	Плагины CLAP не найдены
+No Change	Без изменений
+No Files	Нет файлов
+No MIDI input device found	MIDI-устройств не найдено
+No Recent Sessions	Нет недавних проектов
+No Scrolling	Без прокрутки
+No Time	Без времени
+No VST3 plugins found	Плагины VST3 не найдены
+No Video track — File › Import › Video…	Нет видеодорожки — Файл › Импорт › Видео…
+No audio input: {error}	Нет звукового входа: {error}
+No audio input: {e}	Нет звукового входа: {e}
+No background tasks are running.	Фоновых задач нет.
+No color	Без цвета
+No contributor data was built into this copy.	В эту сборку не встроен список участников.
+No engine	Нет звукового движка
+No impulse response: the track passes unchanged	Нет импульса: звук проходит без изменений
+No markers in view.	Маркеров не видно.
+No markers on this track.	На этой дорожке нет маркеров.
+No matches	Ничего не найдено
+No model credits were built into this copy.	В эту сборку не встроены сведения о моделях.
+No parameters.	Нет параметров.
+No plugins match.	Плагинов не найдено.
+No sample	Нет сэмпла
+No slot picked: inserts on {track}'s first free slot	Слот не выбран: вставка в первый свободный на «{track}»
+No slot picked: select a track, or click an empty insert slot	Слот не выбран: выделите дорожку или щёлкните пустой слот вставки
+No template: a blank session at the sample rate chosen.	Без шаблона: пустой проект с выбранной частотой.
+No track is record-enabled: click the R button on the track to record.	Ни одна дорожка не готова к записи: нажмите кнопку R на дорожке.
+No tracks, at the sample rate chosen below	Без дорожек, с выбранной ниже частотой
+Noise	Шум
+Noise Shaping	Формирование шума
+Non-destructive, applied at playback to the selected MIDI tracks.	Без изменения нот: действует при воспроизведении выделенных MIDI-дорожек.
+None	Нет
+None (blank session)	Нет (пустой проект)
+None yet	Пока нет
+Normalize	Нормализовать
+Normalize to -0.1 dBFS	Нормализовать до −0,1 дБFS
+Not a value for this parameter	Недопустимое значение
+Not available yet.	Пока недоступно.
+Not connected: {folder}	Не подключена: {folder}
+Notation view of the MIDI clip; edit notes in the MIDI Editor or Event List.	Нотная запись MIDI-клипа; ноты правятся в MIDI-редакторе или списке событий.
+Note	Нота
+Note velocity	Сила нажатия
+Nothing to record on yet: add a track with Track › New…, then click its R button.	Записывать пока некуда: добавьте дорожку (Дорожка › Новая…) и нажмите на ней кнопку R.
+Nothing was recorded: the record-enabled tracks received no input	Ничего не записано: на вход дорожек не поступал звук
+Nudge	Сдвиг
+Nudge Clip Gain Down	Уменьшить усиление клипа
+Nudge Clip Gain Up	Увеличить усиление клипа
+Nudge Value	Шаг сдвига
+Number	Номер
+Number of Loops	Число повторов
+OBJECT	ОБЪЕКТ
+OK	ОК
+Object	Объект
+Object / Bed	Объект / основа
+Off	Выкл.
+Offline Processing	Офлайн-обработка
+On	Включено
+On Grid	По сетке
+Only During Playback	Только при воспроизведении
+Only the standard folders	Только стандартные папки
+Open	Открыть
+Open Hat Decay	Открытый хэт: спад
+Open Plugin Editor	Открыть окно плагина
+Open Recent	Недавние
+Open Session	Открыть проект
+Open Session...	Открыть проект…
+Open folder	Открыть папку
+Open {path}	Открыть {path}
+Open/Close Folder	Открыть/закрыть папку
+Opened {name} ({missing} missing media)	Открыт «{name}» (не хватает файлов: {missing})
+Operation	Операция
+Options	Параметры
+Orange	Оранжевая
+Original Time Stamp	Исходная метка времени
+Original Track Height While Pinned	Прежняя высота закреплённой дорожки
+Original color	Исходный цвет
+Osc 2 Detune	Осц. 2: расстройка
+Osc 2 Pitch	Осц. 2: высота
+Osc Mix	Микс осцилляторов
+Other	Другое
+Other Displays	Другие панели
+Out 1-2	Вых 1-2
+Outlines	Контуры
+Output	Выход
+Output Meters	Индикаторы выхода
+Output device	Устройство вывода
+Output for {name}	Выход: {name}
+Output for {}	Выход: {}
+Output window	Окно выхода
+Outputs	Выходы
+Overlap Shadows	Тени перекрытий
+Overlapped Crossfades	Перекрывающиеся кроссфейды
+Overwrite Indicator	Индикатор перезаписи
+PFL (Pre Fader Listen)	PFL (прослушивание до фейдера)
+PREAMP	ПРЕДУСИЛИТЕЛЬ
+PRs	PR
+Page	Страница
+Pan	Панорама
+Pan Automation	Автоматизация панорамы
+Panel layout could not be restored: {error}	Не удалось восстановить панели: {error}
+Panel move was not applied: {error}	Панель не перемещена: {error}
+Panel windows could not be arranged: {error}	Не удалось расставить окна: {error}
+Parabolic...	Парабола…
+Parent folder	Родительская папка
+Parity Report	Отчёт о соответствии
+Paste	Вставить
+Paste Clip Effects	Вставить эффекты клипа
+Paste Clip Gain	Вставить усиление клипа
+Paste Special	Особая вставка
+Path	Путь
+Pause	Пауза
+Peak	Пик
+Peak / Clip	Пик / перегрузка
+Peak Hold	Удержание пика
+Peak dB	Пик, дБ
+Pencil	Карандаш
+Peripherals...	Периферия…
+Phase Invert	Инверсия фазы
+Phaser	Фэйзер
+Piano roll	Пиано-ролл
+Pin Track	Закрепить дорожку
+Pink	Розовый
+Pinned Tracks	Закреплённые дорожки
+Pitch II	Сдвиг тона
+Pitch Shift	Сдвиг высоты тона
+Pitch Shift Legacy	Сдвиг тона (простой)
+Pitch Shifter	Сдвиг тона
+Place Audio File	Поместить аудиофайл
+Place on New Track	Поместить на новую дорожку
+Place on Selected Track	Поместить на выбранную дорожку
+Plate	Пластина
+Plate Reverb	Пластинчатая реверберация
+Play	Воспроизвести
+Play (Space)	Воспроизвести (Пробел)
+Play Edit	Воспроизвести выделение
+Play Timeline	Воспроизвести отрезок линейки
+Play/Stop	Пуск/стоп
+Playback Engine	Звуковой движок
+Playback Engine...	Звуковое устройство…
+Playback stopped: {cause} {then}	Воспроизведение остановлено: {cause} {then}
+Playback stopped: {cause}. {then}	Воспроизведение остановлено: {cause}. {then}
+Playing	Воспроизведение
+Playlists	Плейлисты
+Plug it back in, then use Reconnect audio device in Setup › Playback Engine.	Подключите его снова и нажмите «Переподключить» в «Параметры › Звуковое устройство».
+Plug-in management arrives in a later update.	Управление плагинами появится позже.
+Plugin Automation	Автоматизация плагинов
+Plugin Browser…	Выбор плагина…
+Plugin settings are kept for this run only.	Настройки плагинов — до перезагрузки страницы.
+Polyphonic	Полифонический
+Portuguese (Brazil)	Португальский (Бразилия)
+Post-Roll Amount	Длина пост-ролла
+Post-fader	После фейдера
+Post-roll	Пост-ролл
+Power	Питание
+Pre-Delay	Предзадержка
+Pre-Fader Metering	Индикация до фейдера
+Pre-Roll Amount	Длина пре-ролла
+Pre-fader	До фейдера
+Pre-roll	Пре-ролл
+Pre/Post	До/после фейдера
+Pre/Post-Roll	Пре- и пост-ролл
+Prefer	Предпочитать
+Preferences...	Настройки…
+Prepare DPE Tracks	Подготовить дорожки DPE
+Preserve Fades when Editing	Сохранять фейды при правке
+Preset name	Имя пресета
+Presets	Наборы
+Presets for instruments aren't supported yet.	Пресеты инструментов пока не поддерживаются.
+Presets v	Пресеты ▾
+Presets ▾	Пресеты ▾
+Prevent Others from Overwriting an Open Session	Не давать другим перезаписать открытый проект
+Prevent Tearing	Без разрывов кадра
+Previous	Назад
+Previous page	Предыдущая страница
+Previous steps	Предыдущие шаги
+Print Score...	Печать нот…
+Pro Tools Projects	Проекты
+Pro Tools Search	Поиск
+Processes selected clips offline	Обрабатывает выбранные клипы навсегда (офлайн)
+Processes the selected clips and replaces them with rendered audio.	Обрабатывает выбранные клипы и заменяет их обработанным звуком.
+Processing	Обработка
+Processing State	Состояние обработки
+Processor	Процессор
+Project...	Проект…
+Promote to Main Playlist	Перенести в основной плейлист
+Punch In Frame Offset	Смещение начала записи
+Punch Out Frame Offset	Смещение конца записи
+Purple	Фиолетовая
+Q	Добротность
+Quad	Квадро
+Quantize	Квантизация
+Quantize at {strength}% strength	Квантование, сила {strength}%
+Quantize options	Параметры квантования
+Quantize strength	Сила квантизации
+Quantize to Grid	Квантизовать по сетке
+Quantize to the grid	Квантизовать по сетке
+Quantize with {swing}% swing	Квантование, свинг {swing}%
+Quantize...	Квантование…
+Quit	Выход
+REL GRID	ОТН. СЕТКА
+Range	Диапазон
+Rate (BPM)	Скорость (BPM)
+Rating	Оценка
+Ratio	Пропорционально
+Read	Чтение
+Reading the templates folder…	Чтение папки шаблонов…
+Readout	Показания
+Real name	Настоящее имя
+Real-Time Properties	Свойства в реальном времени
+Recall	Перейти
+Recall Memory Location	Перейти к маркеру
+Recall Memory Location at Original Track	Переходить к маркеру на его дорожке
+Recent	Последние
+Reconnect audio device	Переподключить устройство
+Reconnect it, then use Reconnect audio device in Setup › Playback Engine.	Подключите его снова и выберите «Переподключить устройство» в Установка › Звуковой движок.
+Record	Запись
+Record (F12 or Cmd+Space)	Запись (F12 или Ctrl+Пробел)
+Record Enable	Готовность к записи
+Record Enable Buttons	Кнопки готовности к записи
+Record enable	Готовность к записи
+Record enable for {}	Готовность к записи: {}
+Record into {folder}	Записывать в {folder}
+Recorded {} clip(s)	Записано клипов: {}
+Recording at 24-bit uses {per_min:.1} MB per mono track-minute	Запись 24 бит: {per_min:.1} МБ на минуту моно-дорожки
+Recording at 24-bit uses {size} MB per mono track-minute	Запись 24 бит: {size} МБ на минуту моно-дорожки
+Recording stopped: {cause} The take is kept up to there. {then}	Запись остановлена: {cause} Дубль до этого места сохранён. {then}
+Recording stopped: {cause}. The take is kept up to there. {then}	Запись остановлена: {cause}. Дубль до этого места сохранён. {then}
+Recording stopped: {what} The take is kept up to there. {then}	Запись остановлена: {what} Дубль до этого места сохранён. {then}
+Recover	Восстановить
+Recover Unsaved Work	Восстановить несохранённое
+Recovered “{name}”, but {n} audio file(s) are missing. Save it to keep the changes.	«{name}» восстановлен, но не хватает звуковых файлов: {n}. Сохраните проект, чтобы оставить изменения.
+Recovered “{name}”. Save it to keep the changes.	«{name}» восстановлен. Сохраните проект, чтобы оставить изменения.
+Recti-Fi	Выпрямитель
+Rectified	Выпрямленная
+Rectifier	Выпрямитель
+Rectify	Выпрямление
+Red	Красный
+Redo	Повторить
+Redo {action}	Повторить: {action}
+Redo {l}	Повторить: {l}
+Reduce Visual Effects	Меньше визуальных эффектов
+Reduce motion	Меньше движения
+Reduce visual effects	Меньше визуальных эффектов
+Refresh Report	Обновить отчёт
+Refresh devices	Обновить список устройств
+Regions	Регионы
+Regroup	Перегруппировать
+Release	Затухание
+Remove	Убрать
+Remove Duplicate Notes	Удалить повторяющиеся ноты
+Remove Edit from Bottom	Убрать нижнюю дорожку из выделения
+Remove Edit from Top	Убрать верхнюю дорожку из выделения
+Remove Insert	Убрать вставку
+Remove Pitch Shift	Убрать сдвиг тона
+Remove Send	Убрать посыл
+Remove Sync Point	Убрать точку синхронизации
+Remove Tempo Change	Убрать смену темпа
+Remove Warp	Убрать деформацию
+Remove configuration	Удалить конфигурацию
+Remove deletes the loop iterations and keeps the source clip. Flatten keeps each loop iteration as its own clip.	«Удалить» убирает повторы и оставляет исходный клип. «Развернуть» делает каждый повтор отдельным клипом.
+Remove from Folder	Убрать из папки
+Remove send	Убрать посыл
+Remove this row	Удалить эту строку
+Remove {folder}	Убрать {folder}
+Remove {path}	Убрать {path}
+Remove {what} from the session?	Удалить из проекта: {what}?
+Rename	Переименовать
+Rename Clip	Переименовать клип
+Rename Marker	Переименовать маркер
+Rename Selected Clips	Переименовать выбранные клипы
+Rename Track	Переименовать дорожку
+Rename bus…	Переименовать шину…
+Rename...	Переименовать…
+Rename…	Переименовать…
+Render	Применить
+Render Clip Gain	Применить усиление клипа
+Renderer	Отрисовка
+Renders and AudioSuite processes run to completion before returning.	Рендер и обработка клипов выполняются до конца, прежде чем вернуть управление.
+Renumber Bars...	Перенумеровать такты…
+Reopen the audio devices with these settings	Заново открыть звуковые устройства с этими настройками
+Repeat	Повторить
+Repeat to Fill Selection	Повторить до заполнения выделения
+Repeat...	Повторить…
+Replace	Заменить
+Replace Insert {} for {}	Заменить вставку {}: {}
+Report a problem	Сообщить о проблеме
+Rescan all	Проверить все заново
+Reset	Сбросить
+Reset Advanced Meter Settings	Сбросить параметры индикаторов
+Reset Edit Settings	Сбросить настройки правки
+Reset Panel Layout	Сбросить расположение панелей
+Reset Preferences	Сбросить настройки
+Reset “Don’t Show This Again” Settings	Снова показывать скрытые сообщения
+Resonance	Резонанс
+Restore Last Selection	Вернуть прежнее выделение
+Restore Performance...	Восстановить исполнение…
+Retrospective Record	Запись задним числом
+Return to Zero	В начало
+Return to Zero (Home)	В начало (Home)
+Reverb	Реверберация
+Reverse	Реверс
+Reverse the order	Обратный порядок
+Revert	Вернуть
+Revert Session to Saved...	Вернуть к сохранённому…
+Revert to Saved	Вернуть сохранённое
+Revert “{name}” to its last saved version?	Вернуть «{name}» к сохранённой версии?
+Revert “{name}” to its last saved version? Your changes will be lost.	Вернуть «{name}» к сохранённой версии? Изменения будут потеряны.
+Rewind	Перемотка назад
+Right-click or press Shift+F10 for playback options	Правая кнопка или Shift+F10 — параметры воспроизведения
+Ring Modulator	Кольцевой модулятор
+Room	Комната
+Room Reverb	Реверберация комнаты
+Room Tone	Фон помещения
+Root Note	Основная нота
+Route as an immersive object or to the bed	Направить как объект или в общий микс
+Routing Folder Track	Папка с маршрутизацией
+Ruler	Линейка
+Ruler Lane Color	Цвет линейки
+Ruler Lines	Линии линеек
+Rulers	Линейки
+S, Solo: Clear All Solos	S, соло: снять все соло
+S-Curve	S-кривая
+S-Curve...	S-кривая…
+SENDS A-E	ПОСЫЛЫ A–E
+SENDS F-J	ПОСЫЛЫ F–J
+SHUFFLE	СДВИГ
+SIP (Solo In Place)	SIP (соло на месте)
+SLIP	СВОБОДНО
+SPOT	ТОЧНО
+Sample Peak	Пик по отсчётам
+Sample Rate	Частота дискретизации
+Sample Rate Conversion Quality	Качество смены частоты
+Sample Start	Начало сэмпла
+Sample rate	Частота дискретизации
+Sampler	Сэмплер
+Samples	Отсчёты
+SansAmp PSA-1	Предусилитель
+Saturator	Сатуратор
+Save	Сохранить
+Save As Template...	Сохранить как шаблон…
+Save Logs	Сохранить журналы
+Save Session	Сохранить проект
+Save Session As	Сохранить проект как
+Save Session As...	Сохранить проект как…
+Save Session Copy In...	Сохранить копию проекта…
+Save Track Preset...	Сохранить пресет дорожки…
+Save changes to “{name}” before closing?	Сохранить изменения в «{name}» перед закрытием?
+Save current	Сохранить текущий
+Save preset	Сохранить пресет
+Saved preset {clean}	Пресет сохранён: {clean}
+Scale...	Масштаб…
+Scan CLAP	Найти CLAP
+Scan Media Folders	Проверить папки
+Scan VST3	Найти VST3
+Scan finished: {count} plugins, {failed} files couldn't be loaded	Проверка закончена: плагинов {count}, не загрузилось файлов {failed}
+Scan for new	Найти новые
+Scanned	Проверено
+Scanning Media Folders…	Проверка папок…
+Scanning plugins…	Поиск плагинов…
+Scene And Take	Сцена и дубль
+Sci-Fi	Кольцевой модулятор
+Score Editor	Редактор партитуры
+Score Setup	Настройка партитуры
+Score Setup...	Параметры нот…
+Score composer	Композитор
+Score title	Название
+Scroll Into View	Прокрутить к выделенному
+Scroll Timeline	Прокрутка линейки
+Scroll to Track...	Перейти к дорожке…
+Scrubber	Прослушивание
+Search	Поиск
+Search buses…	Поиск шин…
+Search commands…	Поиск команд…
+Search inputs…	Поиск входов…
+Search installed plugins	Поиск плагинов
+Search instruments…	Поиск инструментов…
+Search name, maker or category	Поиск по названию, автору или категории
+Search outputs…	Поиск выходов…
+Search plugins and presets	Поиск плагинов и пресетов
+Search plugins…	Поиск плагинов…
+Search {n} commands	Поиск среди {n} команд
+Select	Выделение
+Select All	Выделить всё
+Select Playlist	Выбрать плейлист
+Select Tracks in Group	Выбрать дорожки группы
+Select a MIDI clip (or a MIDI track) to edit its notes.	Выберите MIDI-клип (или MIDI-дорожку), чтобы править ноты.
+Select a MIDI clip or MIDI track.	Выберите MIDI-клип или MIDI-дорожку.
+Select a MIDI clip.	Выберите MIDI-клип.
+Select a plugin to see its details and presets.	Выберите плагин, чтобы увидеть сведения и пресеты.
+Select a track first	Сначала выберите дорожку
+Select an audio clip.	Выберите аудиоклип.
+Select an instrument track	Выберите дорожку инструмента
+Select/Split Notes...	Выбрать или разделить ноты…
+Selected Tracks as New AAF/OMF...	Выделенные дорожки в AAF/OMF…
+Selected Tracks as New Session...	Выделенные дорожки в новый проект…
+Selection	Выделение
+Selector	Выделение
+Semitones	Полутоны
+Send A	Посыл A
+Send B	Посыл B
+Send C	Посыл C
+Send D	Посыл D
+Send E	Посыл E
+Send F	Посыл F
+Send G	Посыл G
+Send H	Посыл H
+Send I	Посыл I
+Send J	Посыл J
+Send Level	Уровень посыла
+Send To...	Отправить на…
+Send level	Уровень посыла
+Send level fader	Фейдер уровня посыла
+Send to Back	На задний план
+Send {letter}	Посыл {letter}
+Send {letter}: {bus}	Посыл {letter}: {bus}
+Send {slot} level	Посыл {slot}: уровень
+Send {slot} mute	Посыл {slot}: без звука
+Send {slot} pan	Посыл {slot}: панорама
+Send {which}	Посыл {which}
+Send {which} for {name}	Посыл {which}: {name}
+Send {which} level for {name}	Уровень посыла {which}: {name}
+Send {which} level for {track}	Уровень посыла {which}: {track}
+Send {which} to {name}: {db} dB\nClick for the send fader · drag vertically to adjust · Shift-drag for fine control · Alt-click for 0 dB · right-click for options	Посыл {which} на {name}: {db} дБ\nЩелчок — фейдер · тяните вверх или вниз · Shift — точно · Alt+щелчок — 0 дБ · правая кнопка — параметры
+Send {which} to {name}: {db} dB\nClick for the send fader · drag vertically to adjust · {fine_drag} or Shift-drag for fine control · Alt-click for 0 dB · right-click for options	Посыл {which} на {name}: {db} дБ\nЩелчок — фейдер · тяните вверх или вниз · {fine_drag} или Shift — точно · Alt+щелчок — 0 дБ · правая кнопка — параметры
+Send {which} · Choose destination	Посыл {which} · выбор назначения
+Send {which} · {name}	Посыл {which} · {name}
+Send {} for {}	Посыл {}: {}
+Send {} level	Посыл {}: уровень
+Send {} mute	Посыл {}: без звука
+Send {} pan	Посыл {}: панорама
+Send {} · {}	Посыл {} · {}
+Sends A-E	Посылы A–E
+Sends Default to	Посылы по умолчанию
+Sends F-J	Посылы F–J
+Sensitivity	Чувствительность
+Separate	Разрезать
+Separate clips at detected beats	Разрезать клипы по найденным долям
+Session	Проект
+Session Audio Health	Проверка звука проекта
+Session Data...	Данные проекта…
+Session Info	Сведения о проекте
+Session Info as Text...	Сведения о проекте в текст…
+Session Setup	Настройки проекта
+Session comments	Комментарии к проекту
+Session file: {path}	Файл проекта: {path}
+Session file: {p}	Файл проекта: {p}
+Session media: {files} files, {size} MB in memory (32-bit float)	Звук проекта: файлов {files}, в памяти {size} МБ (32 бит)
+Session media: {} files, {:.1} MB in memory (32-bit float)	Звук проекта: файлов {}, в памяти {:.1} МБ (32 бит)
+Session rate	Частота проекта
+Session...	Проект…
+Set Clip Effects	Задать эффекты клипа
+Set Edit Selection	Задать выделение
+Set Instrument	Выбрать инструмент
+Set Instrument Parameter	Параметр инструмента
+Set Pan	Задать панораму
+Set Plugin Parameter	Параметр плагина
+Set Plugin Parameters	Параметры плагина
+Set Record Tracks to Input Only	Дорожки записи — только вход
+Set Room Tone	Задать фон помещения
+Set Send Surround Pan	Объёмная панорама посыла
+Set Surround Pan	Объёмная панорама
+Set Tempo	Задать темп
+Set UI State	Состояние интерфейса
+Set Video Start	Задать начало видео
+Set Volume	Задать громкость
+Set Zoom	Задать масштаб
+Set the session tempo from the beats	Задать темп проекта по долям
+Setup	Установка
+Shape	Форма
+Shift	Сдвинуть
+Shift (seconds)	Сдвиг (секунды)
+Shift-click for Half-Speed Playback when stopped	Shift+щелчок — воспроизведение на половинной скорости
+Shift...	Сдвинуть…
+Show	Показать
+Show / Hide...	Показать или скрыть…
+Show All Tracks	Показать все дорожки
+Show Dashboard After Closing a Session	Показывать стартовое окно после закрытия проекта
+Show Dashboard Window at Startup	Показывать стартовое окно при запуске
+Show Edit and Mix at once, e.g. one per monitor	Правка и микшер одновременно, например на двух мониторах
+Show Grid Lines	Показывать сетку
+Show Insert Assignment Gain Reduction Meter	Показывать подавление в слотах вставок
+Show Only Tracks in Group	Показать только дорожки группы
+Show Send Assignment Level Meter	Показывать уровень в слотах посылов
+Show Target Playlist	Показать целевой плейлист
+Show Track Gain Reduction Meter	Показывать подавление на дорожке
+Show grid lines	Показывать сетку
+Show in the Mix window	Показывать в микшере
+Show track names	Показывать имена дорожек
+Show volume automation	Показать автоматизацию громкости
+Shuffle Lock	Блокировка сдвига
+Shuffle is locked	«Со сдвигом» заблокирован
+Shuffle is locked ({cmd}-click to unlock)	«Со сдвигом» заблокирован ({cmd}+щелчок — снять)
+Shuffle mode ({fkey}); {cmd}-click locks it out	Режим «Со сдвигом» ({fkey}); {cmd}+щелчок — заблокировать
+Shuttle	Перемотка
+Sibelius	MusicXML
+Sibelius...	MusicXML…
+Sign In	Войти
+Signal Generator	Генератор сигнала
+Simplified Chinese	Китайский (упрощённый)
+Size	Размер
+Sketch...	Эскиз…
+Slip	Свободно
+Slip mode ({fkey}); Shift-click adds Snap to Grid	Свободный режим ({fkey}); Shift+щелчок добавит привязку
+Slow Down	Замедлить
+Small	Маленький
+Smart Tool	Умный инструмент
+Smart Tool (F6+F7 / F7+F8)	Умный инструмент (F6+F7 / F7+F8)
+Smart Tool Fade Adjustment	Правка фейдов умным инструментом
+Smooth and Thin Data after Pass	Сглаживать и прореживать после прохода
+Snap to	Привязка к
+Snap to Grid	Привязка к сетке
+Snare Decay	Малый: спад
+Snare Snappy	Малый: пружина
+Snare Tune	Малый: высота
+Solo	Соло
+Solo Mode	Режим соло
+Solo Safe	Защита от соло
+Solo for {}	Соло: {}
+Some	Некоторые
+Sort	Сортировка
+SoundCraft	AI Звук
+SoundCraft Preferences	Настройки AI Звук
+SoundCraft Session	Проект AI Звук
+SoundCraft failed to start: {}	AI Звук не запустился: {}
+SoundCraft hit an internal error (see the log). Restart SoundCraft to be safe.	В AI Звук произошла внутренняя ошибка (подробности в журнале). Для надёжности обновите страницу.
+SoundCraft hit an internal error (see the log). Your changes were autosaved: save them, then restart SoundCraft.	Внутренняя ошибка. Изменения автосохранены: сохраните проект и обновите страницу.
+SoundFlow	Внешняя автоматизация
+Space Clips…	Расставить клипы…
+Spanish	Испанский
+Speed	Скорость
+Speed Ramp	Изменение скорости
+Speed Up	Ускорить
+Splice	Склейка
+Split into Mono	Разделить на моно
+Spot	Точно
+Spot mode ({fkey}); Shift-click adds Snap to Grid	Режим «По времени» ({fkey}); Shift+щелчок добавит привязку
+Spot to where it was recorded	На место записи
+Start	Начало
+Start Collaboration...	Начать совместную работу…
+Start from	Начать с
+Start from the demo session	Начать с демопроекта
+Start tempo (BPM)	Начальный темп (BPM)
+Start to Fill Selection	Начало до заполнения выделения
+Start to Insertion	Начало до точки вставки
+Starting Number	Начальный номер
+Step Input...	Пошаговый ввод…
+Step Sequencer	Пошаговый секвенсор
+Steps {from}–{to} of {steps}	Шаги {from}–{to} из {steps}
+Stereo	Стерео
+Stop	Стоп
+Stop (Space)	Стоп (Пробел)
+Stop recording before recovering other work.	Остановите запись, прежде чем восстанавливать другую работу.
+Stop recording first	Сначала остановите запись
+Stopped before the punch-in point: nothing was recorded	Остановлено до точки записи: ничего не записано
+Store Plugin State	Сохранить состояние плагинов
+Strength %	Сила, %
+Stretch...	Растянуть…
+Strip	Убрать
+Strip Silence	Убрать тишину
+Strip Silence Rectangles	Участки без тишины
+Sub	Дополнительный
+Sub Counter	Второй счётчик
+SubHarm	Субгармоники
+Subharmonic	Субгармоники
+Subtractive Synth	Субтрактивный синтезатор
+Suffix	Суффикс
+Suppress Automation Write-To Warnings	Не предупреждать о записи автоматизации
+Surround pan: drag the puck · double-click: front centre · Alt-drag: divergence	Панорама: тяните точку · двойной щелчок — центр спереди · Alt — расхождение
+Sustain	Поддержка
+Swing %	Свинг, %
+Sync Point	Точка синхронизации
+Synchronization	Синхронизация
+System	Как в системе
+System Usage	Нагрузка на систему
+TCE Edit to Timeline Selection	Растянуть до выделения на линейке
+TRACKS	ДОРОЖКИ
+Tab	Tab
+Tab Respects Breakpoints in Automation Lanes	Tab учитывает точки автоматизации
+Tab to Transient	Tab к транзиенту
+Table	Таблица
+Tagged Loop Files Only	Только файлы с метками цикла
+Target Playlist	Целевой плейлист
+Task Manager	Диспетчер задач
+Teal	Бирюзовый
+Template	Шаблон
+Templates you save with File › Save As Template are listed here.	Здесь появятся шаблоны из «Файл › Сохранить как шаблон».
+Tempo	Темп
+Tempo (BPM)	Темп (BPM)
+Tempo Change	Смена темпа
+Tempo Change (BPM)	Смена темпа (BPM)
+Tempo Editor	Редактор темпа
+Tempo Operations	Операции с темпом
+Tempo Operations Window	Окно операций с темпом
+Tempo Sync	Синхронизация с темпом
+Text for naming the clips that editing makes from the selected clips:	Имена для клипов, которые правка сделает из выбранных клипов:
+The demo session, at its own sample rate of {hz} Hz.	Демопроект со своей частотой {hz} Гц.
+The demo song, at its own sample rate	Демопесня со своей частотой
+The device allows {}–{} samples; it runs at its default buffer, {} samples.	Устройство допускает {}–{} сэмплов; работает со своим буфером, {}.
+The device allows {}–{} samples; it runs at its default buffer.	Устройство допускает {}–{} сэмплов; работает со своим буфером.
+The device did not take {} samples; it runs at its default buffer, {} samples.	Устройство не приняло буфер {}; работает со своим, {} сэмпл.
+The device did not take {} samples; it runs at its default buffer.	Устройство не приняло буфер {}; работает со своим.
+The device runs at {} samples, not {}.	Буфер устройства — {}, а не {}.
+The device runs only at {} samples.	Устройство работает только с буфером {}.
+The disk is too slow: this take has lost {lost} ms of input so far.	Диск не успевает: потеряно {lost} мс записи.
+The drop was cancelled: the clips changed while you dragged them.	Перенос отменён: клипы изменились.
+The end cannot be beyond {max} samples.	Конец не может быть дальше {max} сэмплов.
+The end is before the start.	Конец раньше начала.
+The end is not a position.	Конец указан неверно.
+The file stays on disk.	Файл остаётся на диске.
+The files stay on disk.	Файлы остаются на диске.
+The mix runs in 512-sample blocks; the buffer size sets the device's own latency.	Микс считается блоками по 512 отсчётов; размер буфера задаёт задержку самого устройства.
+The notes changed during the drag; nothing was erased	Ноты изменились; ничего не стёрто
+The sampler's sample isn't in this session: load {} again	Сэмпла нет в проекте: загрузите {} заново
+The search of the Media Folders stopped.	Поиск в папках остановлен.
+The selected clips take the color in the Edit window too	Выделенные клипы окрасятся и в окне монтажа
+The selected track changed: choose the instrument again	Дорожка сменилась: выберите инструмент заново
+The session plays the file from where it is. Moving or changing the file changes the session.	Проект берёт файл с его места. Перемещение или изменение файла скажется на проекте.
+The session's folder	Папка проекта
+The session's grid is not a note value; the editor snaps to 1/16 notes	Сетка проекта не в нотах; привязка — к 1/16
+The start cannot be negative.	Начало не может быть отрицательным.
+The start is not a position.	Начало указано неверно.
+The template's tracks, routing and settings, with no clips, at the template's sample rate.	Дорожки, маршруты и настройки шаблона без клипов, с его частотой.
+The tracks changed since Delete was chosen; nothing was deleted.	Дорожки изменились; ничего не удалено.
+Theme	Тема
+These settings are saved as you change them; Cancel doesn't undo them.	Эти настройки сохраняются сразу; «Отмена» их не вернёт.
+They are used by {users}	Используют: {users}
+Thin	Проредить
+Thin All	Проредить всё
+This plugin has no editor of its own, or it is not loaded	У этого плагина нет своего окна, или он не загружен
+This plugin's own presets aren't read yet.	Собственные пресеты этого плагина пока не читаются.
+This preference is not available yet.	Эта настройка пока недоступна.
+This view is kept for this run only.	Вид сохраняется до перезагрузки страницы.
+Threshold	Порог
+Threshold dB	Порог, дБ
+Ticks	Тики
+Tile	Плиткой
+Tile Horizontal	Плиткой по горизонтали
+Tile Vertical	Плиткой по вертикали
+Time	Время
+Time (seconds)	Время (секунды)
+Time Compression / Expansion	Сжатие/растяжение времени
+Time Compression Expansion	Сжатие/растяжение времени
+Time Lock/Unlock	Закрепить/открепить по времени
+Time Mode	Режим времени
+Time Operations	Операции со временем
+Time Operations Window	Окно операций со временем
+Time Scale	Шкала времени
+Time Shift	Сдвиг во времени
+Time Stretch	Растяжение времени
+Timebase	Шкала
+Timebase: samples	Шкала: отсчёты
+Timebase: ticks	Шкала: тики
+Timecode	Таймкод
+Timecode Rate	Частота тайм-кода
+Timecode burn-in	Таймкод в кадре
+Timecode rate	Частота таймкода
+Title	Название
+To Current Automation Type	В текущий тип автоматизации
+To File Boundaries	До границ файла
+To File End	До конца файла
+To File Start	До начала файла
+To Fill Selection	До заполнения выделения
+To Selection	По выделению
+Toggle Group Active	Включить/выключить группу
+Toggle Mix/Edit	Переключить микшер/правку
+Toggle Recent Playlist	Переключить на недавний плейлист
+Tom Decay	Том: спад
+Tom Tune	Том: высота
+Tone	Тон
+Touch	Touch
+Track	Дорожка
+Track Color	Цвет дорожки
+Track Comments	Комментарии дорожки
+Track Height	Высота дорожки
+Track Input	Вход дорожки
+Track Lane	Полоса дорожки
+Track Lane Color	Цвет полосы дорожки
+Track List	Список дорожек
+Track Meters	Индикаторы дорожек
+Track Number	Номер дорожки
+Track Output	Выход дорожки
+Track Presets	Пресеты дорожек
+Track Timebase	Шкала дорожки
+Track Transcription Lane	Полоса расшифровки
+Track Type	Тип дорожки
+Track View	Вид дорожки
+Track kind	Вид дорожки
+Track options	Параметры дорожки
+Track tint in the Edit window	Окраска дорожек в окне правки
+Track view for {}	Вид дорожки: {}
+Track — Save Track Preset	Дорожка — сохранить пресет
+Tracks	Дорожки
+Tracks and Groups	Дорожки и группы
+Tracks: {n}	Дорожек: {n}
+Tracks: {}	Дорожек: {}
+Transcript	Расшифровка
+Transcription Settings...	Настройки расшифровки…
+Transparency	Прозрачность
+Transport	Транспорт
+Transport Online	Транспорт онлайн
+Transport Status	Состояние транспорта
+Transpose	Транспонировать
+Transpose down a semitone	На полутон вниз
+Transpose down an octave	На октаву вниз
+Transpose up a semitone	На полутон вверх
+Transpose up an octave	На октаву вверх
+Transpose...	Транспонировать…
+Trim	Обрезать
+Trim Clip	Обрезать клип
+Trim Playlist	Обрезать плейлист
+Trim and Downmix	Обрезать и свести
+Trim to All Enabled	Trim для всех включённых
+Trim to Current	Trim к текущему
+Triplet	Триоль
+Type	Тип
+Type to search preferences	Поиск по настройкам
+Type: AAF • external PCM WAV	Тип: AAF • внешние WAV
+UI Customization	Настройка интерфейса
+UI Theme	Тема интерфейса
+UI frame time: {:.1} ms	Время кадра: {:.1} мс
+UI frame time: {ms} ms	Время кадра: {ms} мс
+UNDO HISTORY	ИСТОРИЯ ОТМЕНЫ
+Undo	Отменить
+Undo History	История отмены
+Undo steps: {n}	Шагов отмены: {n}
+Undo steps: {}	Шагов отмены: {}
+Undo {action}	Отменить: {action}
+Undo {l}	Отменить: {l}
+Unfreeze	Разморозить
+Ungroup	Разгруппировать
+Ungroup All	Разгруппировать всё
+Universe	Обзор
+Unknown vendor	Неизвестный производитель
+Unloop	Убрать зацикливание
+Unloop...	Снять цикл…
+Unsaved Changes	Несохранённые изменения
+Unspecified	Не указано
+Untitled	Без названия
+Update Active Configuration	Обновить активную конфигурацию
+Update check is not supported in the web browser.	В браузере проверка обновлений не нужна: сборку обновляет администратор сервера.
+Upper Gain	Верх: усиление
+Upper Solo	Верх: соло
+Use	Использовать
+Use MIDI to Tap Tempo	Задавать темп с MIDI
+Use Reconnect audio device in Setup › Playback Engine, or restart SoundCraft.	Выберите «Переподключить устройство» в Установка › Звуковой движок или обновите страницу.
+Use Reconnect audio device in Setup › Playback Engine.	Выберите «Переподключить устройство» в Установка › Звуковой движок.
+User Time Stamp	Пользовательская метка времени
+User presets need the desktop app.	Свои пресеты доступны только в настольной версии.
+Username	Имя пользователя
+Uses the edit selection.	Действует на выделение.
+VCA Master	Мастер VCA
+VENUE Channel Names as Track Names	Имена каналов пульта как имена дорожек
+VU	VU
+Value	Значение
+Value in {suffix}	Значение, {suffix}
+Vari-Fi	Изменение скорости
+Velocity	Сила нажатия
+Velocity Sens	Чувствительность к силе
+Version	Версия
+Version {version}	Версия {version}
+Version {}	Версия {}
+Video	Видео
+Video Sync Offset...	Сдвиг синхронизации видео…
+Video Track	Видеодорожка
+Video Track Offline	Видеодорожка недоступна
+Video Track Online	Видеодорожка онлайн
+Video Universe	Обзор видео
+Video tracks cannot be consolidated.	Видеодорожки нельзя объединить.
+Video...	Видео…
+View	Вид
+View Flags	Флаги вида
+Views	Виды
+Voice for {name}	Голос: {name}
+Voice for {}	Голос: {}
+Voice: dyn plays the track, off makes it inactive	Голос: dyn — дорожка звучит, off — дорожка неактивна
+Volume	Громкость
+Warnings & Dialogs	Предупреждения и диалоги
+Waveform	Форма волны
+Waveform Zoom	Масштаб волны
+Waveform zoom in (Cmd+Alt+])	Увеличить волну (Ctrl+Alt+])
+Waveforms	Волны
+Wet Solo	Только эффект
+Whole File	Весь файл
+Whole note	Целая нота
+Width	Ширина
+Window	Окно
+Window Configuration List	Список конфигураций окон
+Window Configurations	Конфигурации окон
+Window configuration could not be restored: {error}	Не удалось восстановить расположение окон: {error}
+Without a name, the clips keep their names.	Без имени клипы сохранят свои имена.
+Workspace	Рабочая область
+Workspaces	Рабочие области
+Workspaces to Front	Рабочие области на передний план
+Write Automation	Записать автоматизацию
+Write MIDI Real-Time Properties	Записать свойства MIDI в реальном времени
+Write Trim Automation	Записать автоматизацию Trim
+Write automation for the selected tracks:	Записать автоматизацию для выбранных дорожек:
+Write to All Enabled	Записать во все включённые
+Write to Current	Записать в текущий
+X-OR (Cancels Previous Solo)	X-OR (отменяет прежнее соло)
+Yellow	Жёлтый
+Zeros	Нули
+Zoom By	Масштаб на
+Zoom In	Увеличить
+Zoom Out	Уменьшить
+Zoom Preset	Пресет масштаба
+Zoom Presets	Пресеты масштаба
+Zoom Toggle	Переключить масштаб
+Zoom Toggle (E)	Переключить масштаб (E)
+Zoom Toggle Follows Edit Selection	Переключатель масштаба следует за выделением
+Zoom in (Cmd+])	Увеличить (Ctrl+])
+Zoom out (Cmd+[)	Уменьшить (Ctrl+[)
+Zoom preset (click to recall, Cmd-click to store)	Пресет масштаба (щелчок — применить, Ctrl+щелчок — запомнить)
+Zoom to Selection	Масштаб по выделению
+\"{name}\" is used by {users}	«{name}» используют {users}
+`{c}` is not available: {why}	«{c}» недоступно: {why}
+`{name}` has no parameter(s): {list}	у «{name}» нет параметров: {list}
+a bus named `{name}` exists	шина «{name}» уже есть
+a clip on the timeline, which is removed too.	клип на линейке, который тоже удаляется.
+a group named `{name}` already exists	группа «{name}» уже есть
+a track named `{name}` already exists	дорожка «{name}» уже есть
+all insert slots are in use	все слоты вставок заняты
+all send slots are in use	все слоты посылов заняты
+analyse at most 20 minutes at a time	анализ — не больше 20 минут за раз
+audio	звук
+audio files go on audio tracks	звуковые файлы ставятся на звуковые дорожки
+audio on	звук включён
+audio unavailable for clip `{name}`	нет звука клипа «{name}»
+auto {mode}	авто: {mode}
+auto {}	авто: {}
+automation filesystem access is not granted: read authority is absent: {path}	нет доступа к файлу: {path}
+automation filesystem access is not granted: write authority is absent: {path}	нет доступа к файлу: {path}
+aux	шина эффектов
+bad parameters for `{c}`: {why}	неверные параметры «{c}»: {why}
+blocks	блоки
+cannot create `{id}`	не удалось создать «{id}»
+clip	клип
+clip has no length	у клипа нет длины
+clip not found	клип не найден
+comments	комментарии
+constant	постоянно
+custom	своё
+day	дн.
+default buffer	буфер по умолчанию
+empty send slot	пустой посыл
+empty slot	пустой слот
+end	конец
+extreme	очень большой
+file	файл
+fit to window	по размеру окна
+folder	папка
+front	спереди
+hour	ч
+insert	вставка
+inst	инструмент
+internal error (see the log)	внутренняя ошибка
+internal error in `{c}`: {why}	внутренняя ошибка в «{c}»: {why}
+invert	инвертировать
+jumbo	огромный
+large	большой
+latch	защёлка
+leave Shuffle mode before locking it	сначала выйдите из режима «Со сдвигом»
+less than a minute ago	меньше минуты назад
+linear	линейно
+make a timeline selection first	сначала выделите участок на таймлайне
+make an edit selection first	сначала выделите участок
+marker	маркер
+master	мастер
+media offline	звук недоступен
+media offline: {e}	файл недоступен: {e}
+media offline: {why}	файл недоступен: {why}
+medium	средний
+micro	микро
+midi	MIDI
+mini	мини
+minute	мин
+missing media: {list}	не хватает файлов: {list}
+modified	изменено
+movie missing from session	видео нет в проекте
+movie offline	видео недоступно
+mute	заглушение
+new	новый
+new bus...	новая шина…
+new mono bus	новая моно-шина
+new stereo bus	новая стерео-шина
+no MIDI or instrument tracks to notate	нет дорожек для нот
+no audio engine	нет звукового движка
+no audio input device	нет устройства ввода
+no audio track is record-enabled	ни одна аудиодорожка не готова к записи
+no automation has been copied	автоматизация не скопирована
+no bus `{name}`	нет шины «{name}»
+no clip effects have been copied	эффекты клипа не скопированы
+no clip gain has been copied	усиление клипа не скопировано
+no clips	нет клипов
+no clips selected	клипы не выделены
+no clips to export	нет клипов для экспорта
+no device (silent clock)	нет устройства (без звука)
+no engine	нет звукового движка
+no group	без группы
+no input	нет входа
+no insert	нет вставки
+no instrument	нет инструмента
+no markers on the clipboard	в буфере нет маркеров
+no output	нет выхода
+no output `{name}`	нет выхода «{name}»
+no path yet: pass `path` (Save As)	проект ещё не сохранён: «Сохранить как»
+no presets folder	нет папки пресетов
+no previous selection to restore	прошлого выделения нет
+no selected clip has a sync point	у выделенных клипов нет точки синхронизации
+no such audio file	нет такого файла
+no such clip	нет такого клипа
+no such clip, or it is edit-locked	нет такого клипа, или он заблокирован
+no such playlist	нет такого плейлиста
+no such track	нет такой дорожки
+no track	нет дорожки
+nogrp	без гр.
+none	нет
+not a MIDI clip	это не MIDI-клип
+notes	ноты
+nothing to clear: pass `clips` or `sources`, or select them in the Clip List	нечего удалять: выберите клипы в списке
+nothing to import	нечего импортировать
+nothing to move into that folder	нечего перемещать в эту папку
+nothing to redo	нечего повторять
+nothing to undo	нечего отменять
+off	выкл
+only instrument tracks have an instrument	инструмент бывает только на инструментальной дорожке
+opened on first record or monitor	откроется при первой записи или мониторинге
+pan	панорама
+parabolic	парабола
+playlist	плейлист
+plugin	плагин
+quantize	квантование
+read	чтение
+recently	недавно
+regions	регионы
+ruler	линейка
+s-curve	S-кривая
+samples	сэмплы
+saved	сохранено
+select MIDI clips	выделите MIDI-клипы
+select a MIDI or instrument track	выберите MIDI-дорожку или инструмент
+select a clip	выделите клип
+select a range on the timeline	выделите участок на таймлайне
+select a range to analyse	выделите участок для анализа
+select an audio clip	выделите звуковой клип
+select an audio track to generate on	выберите звуковую дорожку
+select audio clips first	сначала выделите звуковые клипы
+select audio on an audio track	выделите звук на звуковой дорожке
+select clips or files in the Clip List	выберите клипы или файлы в списке клипов
+select some audio first	сначала выделите звук
+select two or more clips	выделите два клипа или больше
+selection	выделение
+selection is empty	ничего не выделено
+semitones	полутоны
+send level	уровень посыла
+send mute	звук посыла
+send pan	панорама посыла
+silent clock	без звука
+small	маленький
+start	начало
+stop recording before changing the audio device	остановите запись, чтобы сменить звуковое устройство
+stop recording first	сначала остановите запись
+stopped asking for audio	перестал запрашивать звук
+stretch	растяжение
+suffix	суффикс
+that playlist is already active	этот плейлист уже активен
+the Video track has no clips	на видеодорожке нет клипов
+the audio engine hit an internal error (see the log)	внутренняя ошибка звукового движка
+the clip \"{name}\"	клип «{name}»
+the clip has no clip effects	у клипа нет эффектов
+the clip is locked	клип заблокирован
+the clip's audio is not loaded	звук клипа не загружен
+the clipboard is empty	буфер обмена пуст
+the file \"{name}\"	файл «{name}»
+the plugin isn't on the track	плагина нет на дорожке
+the scan was stopped	проверка остановлена
+the selection is empty	ничего не выделено
+the selection is too short	выделение слишком короткое
+the session has no Video track	в проекте нет видеодорожки
+the session has no tracks	в проекте нет дорожек
+the session has not been saved	проект не сохранён
+the track has no instrument	на дорожке нет инструмента
+the track has no playlist	на дорожке нет плейлиста
+there is no audio to prepare	нет звука для подготовки
+too much audio to generate in one command	слишком длинный звук для одной команды
+touch	касание
+track	дорожка
+transpose	транспонирование
+trim	trim
+unknown bus `{name}`	неизвестная шина «{name}»
+unknown command `{c}`	неизвестная команда «{c}»
+unknown format	неизвестный формат
+unknown grid value or format	неизвестный шаг сетки
+unknown mode `{name}`	неизвестный режим «{name}»
+unknown plugin	неизвестный плагин
+unknown plugin `{name}`	неизвестный плагин «{name}»
+unknown tool	неизвестный инструмент
+unknown track	неизвестная дорожка
+unsaved changes	несохранённые изменения
+unsaved changes and an unfinished recording	несохранённые изменения и незаконченная запись
+unsupported: {why}	не поддерживается: {why}
+video	видео
+volume	громкость
+waveform	волна
+write	запись
+{action} {plugin}	{action} {plugin}
+{bars} bars	{bars} такт.
+{b}-bit	{b} бит
+{clips} and {files}	{clips} и {files}
+{clips} audio clips checked · {issues} issues	Проверено клипов: {clips} · замечаний: {issues}
+{count} match	Найдено: {count}
+{device} · {rate} Hz · {channels} ch	{device} · {rate} Гц · каналов: {channels}
+{device} · {rate} Hz · {channels} ch · {buffer}	{device} · {rate} Гц · каналов: {channels} · {buffer}
+{done} for this session only	{done} только для этого сеанса
+{done} for this session only: {reason}	{done} только для этого сеанса: {reason}
+{format} folder…	Папка {format}…
+{from} renamed to {to}	{from} переименован в {to}
+{group}, {n} plugins	{group}, плагинов: {n}
+{label}, {count} plugins	{label}, плагинов: {count}
+{letter}, Send {which} for {track}	{letter}, посыл {which}: {track}
+{menu} — {command}	{menu} — {command}
+{mode} mode ({fkey}); Shift-click adds Snap to Grid	Режим «{mode}» ({fkey}); Shift+щелчок добавит привязку
+{name} (not connected)	{name} (не подключено)
+{name} at {at}.	«{name}»: {at}.
+{name} clip preview	Просмотр клипа «{name}»
+{name} loaded into the sampler	«{name}» загружен в сэмплер
+{name} markers	Маркеры: {name}
+{name} on {track} put out invalid audio, so it is bypassed until playback stops or starts again.	{name} на «{track}» выдал испорченный звук и отключён до следующего воспроизведения.
+{name} send level	{name}: уровень посыла
+{name} starts at {start}.	«{name}» начинается с {start}.
+{name} · Send {letter}	{name} · посыл {letter}
+{name} · {notes} notes · {selected} selected · Pencil: add · drag: move/select · drag an end: resize · arrows: move · Delete: remove	{name} · нот: {notes} · выделено: {selected} · карандаш — добавить · тяните — переместить или выделить · за край — длина · стрелки — сдвиг · Delete — удалить
+{name} · {notes} notes · {selected} selected · click or drag across notes: erase · Esc: cancel	{name} · нот: {notes} · выделено: {selected} · щёлкните или проведите по нотам — стереть · Esc — отмена
+{name} · {notes} notes · {selected} selected · drag: move/select · drag an end: resize · arrows: move · Delete: remove	{name} · нот: {notes} · выделено: {selected} · тяните — переместить или выделить · за край — длина · стрелки — сдвиг · Delete — удалить
+{name} — {format} from channel {channel}	{name} — {format} с канала {channel}
+{name}, favorite	{name}, избранный
+{name}, folder track	{name}, папка
+{name}, hidden	{name}, скрыт
+{name}: file is too large to import	{name}: файл слишком большой
+{name}: no audio	{name}: нет звука
+{name}: offline	{name}: недоступен
+{name}: {bpm} BPM, {meter}, {hz} Hz	{name}: {bpm} BPM, {meter}, {hz} Гц
+{note} dotted	{note} с точкой
+{note} dotted triplet	{note} с точкой, триоль
+{note} triplet	{note}, триоль
+{n} bar	{n} такт
+{n} bars	{n} такт.
+{n} ch	каналов: {n}
+{n} clip	{n} клип
+{n} clips	Клипов: {n}
+{n} clips on the timeline, which are removed too.	Клипы на таймлайне ({n}) тоже удалятся.
+{n} day ago	{n} дн. назад
+{n} days ago	{n} дн. назад
+{n} file	{n} файл
+{n} files	{n} файлов
+{n} frame	{n} кадр
+{n} frames	{n} кадр.
+{n} hour ago	{n} ч назад
+{n} hours ago	{n} ч назад
+{n} minute ago	{n} мин назад
+{n} minutes ago	{n} мин назад
+{n} of the files are used by {users}	Файлов используют {users}: {n}
+{n} samples	{n} сэмпл.
+{n} take	{n} дубль
+{n} takes	Дублей: {n}
+{n} track	{n} дорожка
+{n} tracks	Дорожек: {n}
+{n} tracks · {meter}	Дорожек: {n} · {meter}
+{n} {unit} ago	{n} {unit} назад
+{n} {unit}s ago	{n} {unit} назад
+{path} added. Scan for new reads its plugins.	{path} добавлена. «Найти новые» прочитает её плагины.
+{path} removed	{path} убрана
+{path}: too large to import	{path}: файл слишком большой
+{path}\nnot found	{path}\nне найден
+{place} is now a kept window	{place}: окно закреплено
+{plugin} hidden	{plugin} скрыт
+{plugin} inserted on {track}	{plugin} вставлен на «{track}»
+{plugin} inserted on {track} with {preset}	{plugin} вставлен на «{track}» с пресетом {preset}
+{plugin} inserted on {track}, but {preset} couldn't be loaded: {e}	{plugin} вставлен на «{track}», но пресет {preset} не загрузился: {e}
+{plugin} inserted on {track}, replacing {old}	{plugin} вставлен на «{track}» вместо {old}
+{plugin} is a favorite	{plugin} в избранном
+{plugin} is an effect: drop it on an insert slot	{plugin} — эффект: перетащите в слот вставки
+{plugin} is an instrument: drop it on an instrument track's instrument slot	{plugin} — инструмент: перетащите в слот инструмента
+{plugin} is no longer a favorite	{plugin} убран из избранного
+{plugin} not inserted: insert {slot} is no longer empty	{plugin} не вставлен: слот {slot} уже занят
+{plugin} not inserted: {e}	{plugin} не вставлен: {e}
+{plugin} not inserted: {why}	{plugin} не вставлен: {why}
+{plugin} preset	Пресет {plugin}
+{plugin} preset {preset}, {details}	{plugin}, пресет {preset}, {details}
+{plugin} shown	{plugin} показан
+{plugin}, {details}	{plugin}, {details}
+{plugin}, {details}, favorite	{plugin}, {details}, избранный
+{preset} already exists	{preset} уже есть
+{preset} deleted	Удалён пресет {preset}
+{preset}, preset	{preset}, пресет
+{question} Your changes will be lost.	{question} Изменения будут потеряны.
+{rate} Hz (resampled to the device rate)	{rate} Гц (с пересчётом под устройство)
+{row}, step {step}	{row}, шаг {step}
+{seconds:.2} s	{seconds:.2} с
+{shown} of {total} plugins	Плагинов: {shown} из {total}
+{sr} Hz{note}	{sr} Гц{note}
+{track} · Send {letter}	{track} · посыл {letter}
+{track}, slot {slot}	{track}, слот {slot}
+{undo}   {ms:.1} ms/frame	{undo}   {ms:.1} мс/кадр
+{value} sec	{value} с
+{value}, dotted	{value} с точкой
+{value}, triplet	{value}, триоль
+{}  (missing)	{}  (нет файла)
+{} audio clips checked · {} issues	Проверено клипов: {} · замечаний: {}
+{} ch	каналов: {}
+{} folder	Папка {}
+{} folder, closed	Папка {}, свёрнута
+{} folder, open	Папка {}, развёрнута
+{} folder: {}	Папка {}: {}
+{} pan {}	{} панорама {}
+{} samples	{} сэмпл.
+{} track name	Имя дорожки: {}
+{} volume	{}: громкость
+{} · {} Hz · {} ch	{} · {} Гц · каналов: {}
+{} · {} Hz · {} ch · {}	{} · {} Гц · каналов: {} · {}
+{}, active	{}, включён
+{}, bypassed	{}, в обход
+{}: missing	{}: нет файла
+· Insert {slot}	· вставка {slot}
+· preset: {preset}	· пресет: {preset}
+· {n}	· {n}
+· {plugin} preset: {preset}	· пресет {plugin}: {preset}
+“{name}” already exists. Do you want to replace it?	«{name}» уже есть. Заменить?
+“{name}” has {what} from an earlier run, autosaved {age}.	В «{name}» — {what} с прошлого раза, автосохранение {age}.
+“{name}” stopped asking for audio	«{name}» перестал запрашивать звук
+“{name}” was disconnected	«{name}» отключён
+“{name}” would need {reps} loops to fill that; a clip loops at most {max} times	«{name}» пришлось бы повторить {reps} раз, а можно не больше {max}
+“{}” already exists. Do you want to replace it?	«{}» уже есть. Заменить?
+−Bin	−двоич.
+★ Favorites	★ Избранное
+♩ = {bpm:.2}   {n}/{d}	♩ = {bpm:.2}   {n}/{d}
+🔍 Find clips	🔍 Найти клипы
+About AI Звук	О программе AI Звук
+Add Key Change	Добавить смену тональности
+Auto Rename	Автопереименование
+Bars	Такты
+Beats	Доли
+Bounce Stems	Свести стемы
+Brand	Фирменная
+Browse	Обзор
+Capture	Захватить
+Change Duration	Изменить длительность
+Change Meter	Изменить размер
+Change Velocity	Изменить силу нажатия
+Click/Countoff	Метроном и отсчёт
+Clip Groups	Группы клипов
+Clips and MIDI panels belong to the Edit window	Панели клипов и MIDI относятся к окну правки
+Constant	Постоянный
+Copy Selection to	Копировать выделение в
+Copy to Send	Копировать в посыл
+Cut Time	Вырезать время
+Dashboard	Панель запуска
+Delete Unused	Удалить неиспользуемые
+Disk Allocation	Размещение на дисках
+Enter	Ввод
+Export Clip Groups	Экспорт групп клипов
+Export Clips as Files	Экспорт клипов в файлы
+Flatten Performance	Закрепить исполнение
+Front	Передний
+Get Info	Свойства
+Hardware	Оборудование
+Home	В начало
+Identify Beat	Определить долю
+Input Quantize	Квантизация ввода
+Insert Time	Вставить время
+Loop	Зациклить
+Move Selection to	Переместить выделение в
+Move Song Start	Сдвинуть начало песни
+Move to New Folder	Переместить в новую папку
+Mute/Unmute	Заглушить/включить
+Pan (drag; double-click centres)	Панорама (тяните; двойной щелчок — в центр)
+Parabolic	Параболический
+Preferences	Настройки
+Print Score	Печать партитуры
+Renumber Bars	Перенумеровать такты
+Restore Performance	Вернуть исполнение
+Revert Session to Saved	Вернуть сохранённый проект
+Sample	Сэмпл
+Save As Template	Сохранить как шаблон
+Save Session Copy In	Сохранить копию проекта в
+Save Track Preset	Сохранить пресет дорожки
+Scale	Масштабировать
+Scroll to Track	Прокрутить к дорожке
+Select/Split Notes	Выбрать/разделить ноты
+Selected Tracks as New Session	Выбранные дорожки как новый проект
+Send To	Отправить в
+Send pan (drag; double-click centres)	Панорама посыла (тяните; двойной щелчок — в центр)
+Session Data	Данные проекта
+Session Info as Text	Сведения о проекте текстом
+Show / Hide	Показать/скрыть
+Space	Пробел
+Space Clips	Расставить клипы
+Step Input	Пошаговый ввод
+Stretch	Растянуть
+Vel	Сила
+disk full	диск заполнен
+equal power	равная мощность
+Current Feet+Frames Position	Текущая позиция в футах и кадрах
+Current Timecode Position	Текущая позиция таймкода
+External Timecode Offset	Сдвиг внешнего таймкода
+MIDI Input Devices	Устройства MIDI-ввода
+MIDI Input Filter	Фильтр MIDI-ввода
+MIDI Studio	MIDI-студия
+Peripherals	Периферия
+Project	Проект
+Start Collaboration	Начать совместную работу
+Transcription Settings	Настройки расшифровки
+Video Sync Offset	Сдвиг синхронизации видео
+Help	Справка
+Shuffle	Сдвиг
+Grid Mode	Сетка
+Tool	Инструмент
+Trimmer	Обрезка
+Yes	Да
+No	Нет
+Save Changes	Сохранить изменения
+Fader	Фейдер
+Master	Мастер
+Audio Tracks	Аудиодорожки
+MIDI Tracks	MIDI-дорожки
+Aux	AUX
+Folder	Папка
+New Track	Новая дорожка
+Rename Session	Переименовать проект
+Session Name	Имя проекта
+Comments:	Комментарии:
+Gain (dB)	Усиление (дБ)
+Fade In	Фейд-ин
+Fade Out	Фейд-аут
+Crossfade	Кроссфейд
+Equal Gain	Равное усиление
+Bounce Source	Источник сведения
+File Type	Тип файла
+Save to	Сохранить в
+Sample Rate:	Частота:
+Edit Window	Окно правки
+Mix Window	Окно микшера
+Inserts	Вставки
+Sends	Посылы
+Send	Посыл
+Input Level	Уровень входа
+Output Level	Уровень выхода
+Playhead	Курсор воспроизведения
+Insertion Point	Точка вставки
+Grid:	Сетка:
+Nudge:	Сдвиг:
+Main	Главный
+Count In	Отсчёт
+Metronome	Метроном
+Online	Онлайн
+Tempo:	Темп:
+Meter:	Размер:
+Cursor	Курсор
+Untitled Session	Проект без названия
+Bit Crusher	Понижение разрядности
+32-bit	32 бита
+Russian	Русский
+Auto {}	Авто {}
+{n} plugins	Плагинов: {n}
+{name} · {n} takes	{name} · дублей: {n}
+{plugin} — {preset}	{plugin} — {preset}
+LFO	LFO
+1 — Shortest	1 — самая короткая
+Allow Sends to Persist During Low-Latency Monitoring	Оставлять посылы при мониторинге без задержки
+Always Fill Channel Strips when Banking	Всегда заполнять полосы каналов
+Auto Accept Adjust Bounds	Автоматически принимать границы
+Auto-Switch Input Language	Переключать язык ввода автоматически
+Autosave failed: {error}	Автосохранение не удалось: {error}
+Back/Forward Time Scale	Масштаб времени назад/вперёд
+Beat Detective	Анализ ритма
+Cannot record: no MIDI input device is connected (Setup > Playback Engine lists them)	Запись невозможна: MIDI-устройство не подключено
+Cannot record: the audio engine has not finished the previous record pass yet (is the audio device running?)	Запись невозможна: прошлая запись ещё не закончена
+Ceiling	Потолок
+Coalesce VCA Controller Automation	Объединить автоматизацию VCA
+Color Break High	Смена цвета: верх
+Color Break Low	Смена цвета: низ
+Console-Style Input Monitoring Indicators	Индикаторы мониторинга как на пульте
+Copy full sources when saving	Копировать исходные файлы целиком
+Copy to	Копировать в
+Custom Fast Forward/Rewind Speed	Скорость перемотки
+Custom Shuttle Lock Speed	Скорость перемотки с фиксацией
+DC Rmv	Убрать постоянную составляющую
+DeEss	Деэссер
+Default Automatic Naming to English	Автоматические имена на английском
+Default Handle Length	Запас по краям клипов
+Default Sliced-Loop Fade	Фейд нарезанных петель
+Delay (ticks)	Задержка (тики)
+Delay Compensation for External Devices	Компенсация задержки внешних устройств
+Digital VU	Цифровой VU
+Downmix to Surrounds	Сведение в объёмные каналы
+Edit Insertion Follows Scrub and Shuttle	Точка вставки следует за перемоткой
+Edit Window Follows Banking	Окно монтажа следует за банками
+Mix Window Follows Banking	Микшер следует за банками
+Enable Analog Console Processing in New Sessions	Аналоговая окраска в новых проектах
+Enable Elastic Audio on New Tracks	Эластичное время на новых дорожках
+Enable Track Notes Dialog	Окно заметок дорожки
+Fades Dialog Preview Post-Roll	Прослушивание фейда: после
+Fades Dialog Preview Pre-Roll	Прослушивание фейда: до
+File path	Путь к файлу
+Fine	Точно
+Follow Main Time Scale	По основной шкале времени
+Fretboard (not available yet)	Гриф (пока недоступно)
+Get Preferences	Получить настройки
+Set Preferences	Задать настройки
+HF Q	ВЧ: добротность
+LF Q	НЧ: добротность
+MF Q	СЧ: добротность
+HP Q	ФВЧ: добротность
+LP Q	ФНЧ: добротность
+HMF Freq	Верх. средние: частота
+HMF Gain	Верх. средние: усиление
+HMF Q	Верх. средние: добротность
+LMF Freq	Ниж. средние: частота
+LMF Gain	Ниж. средние: усиление
+LMF Q	Ниж. средние: добротность
+Import Sliced Loops as Clip Groups	Импортировать нарезанные петли группами клипов
+Include Sends in Trim Mode	Учитывать посылы в режиме подстройки
+Its session file may have changed since, so save this recovery as a new session.	Файл проекта мог измениться: сохраните восстановленное как новый проект.
+Keep Unused Folders on Session Close	Не удалять неиспользуемые папки
+Latch Fast Forward and Rewind	Фиксировать перемотку
+Limit	Лимитер
+Linear Extended	Линейная расширенная
+Link Record and Play Faders	Связать фейдеры записи и воспроизведения
+Locate source files in:	Искать исходные файлы в:
+Lock File Extension	Расширение файла блокировки
+LoFi	Лоу-фай
+MIDI / Score Editor Display	Редактор MIDI и нот
+MIDI Beat Clock	MIDI-синхронизация
+MIDI Input Display	Показ входных MIDI-нот
+MIDI Input Monitoring Follows Selected Track	MIDI-мониторинг следует за выделенной дорожкой
+MIDI Live Mode	Живой MIDI
+MIDI Note 60	MIDI-нота 60
+MIDI Thru	Сквозной MIDI
+Machine Control	Управление аппаратурой
+Make new recordings in this folder instead of the session's. While it isn't connected, Record says so and doesn't start.	Новые записи — в эту папку, а не в папку проекта. Если она не подключена, запись не начнётся.
+Manual	Вручную
+Manual Trigger	Ручной запуск
+ModDly	Модуляция с задержкой
+Multichannel	Многоканальный
+Mute Record-Armed Tracks While Stopped	Глушить дорожки записи при остановке
+New Tracks Default to Tick Timebase	Новые дорожки — по тактам
+No object tracks. Object routing isn't available yet.	Объектных дорожек нет.
+Note Display	Отображение нот
+Notes	Заметки
+Numeric Keypad	Цифровая клавиатура
+On Exiting Trim Mode	При выходе из подстройки
+Opened {name}	Открыт «{name}»
+Organize Plugin Menus By	Группировать плагины
+Organize Track I/O Menus By	Группировать входы и выходы
+Pan {n}	Панорама {n}
+Pencil Resolution for Controller Data	Шаг карандаша для контроллеров
+Personalize the Experience	Под себя
+Pitch	Высота
+Play Start Follows Timeline Selection	Начало воспроизведения — от выделения
+Play Start Latency	Задержка запуска
+Play from this folder when several hold the same recording.	Брать запись отсюда, если она есть в нескольких папках.
+Plugin Controls Default to Auto-Enabled	Автоматизация плагинов включена сразу
+Prefer {folder}	Предпочитать {folder}
+Punch Recording	Запись по точкам
+Punch Recording Crossfade Length	Кроссфейд записи по точкам
+QuickPunch	Быстрая запись по точкам
+TrackPunch	Запись по точкам на дорожку
+DestructivePunch	Запись по точкам с заменой
+Randomize Marker Color Upon Creation	Случайный цвет новых маркеров
+Rate	Скорость
+Read every plugin file again	Прочитать все плагины заново
+Read only plugin files that are new or changed	Читать только новые и изменённые
+Record (Cmd+Space)	Запись (Ctrl+Пробел)
+Remote Mode	Удалённый режим
+Remove Range Selection after Opening a MIDI or Score Editor	Снимать выделение при открытии редактора
+Remove Range Selection after Zooming In	Снимать выделение после увеличения
+Rendered File Bit Depth	Разрядность созданных файлов
+Reset Logging	Сбросить журнал
+RingMod	Кольцевая модуляция
+Satur	Сатуратор
+Send Fully Overlapped Clips to a Playlist While Editing	Перекрытые клипы при монтаже — в плейлист
+Send Fully Overlapped Clips to a Playlist While Recording	Перекрытые клипы при записи — в плейлист
+Send Pans Default to Follow Main Pan	Панорама посылов следует за основной
+Separate Clip Operates on All Related Takes	Разрезать и все связанные дубли
+Separate Grid Settings when Zoomed In	Своя сетка при увеличении
+Show Marker Lane Colors in Timeline Rulers	Цвета маркеров на линейке
+Show Marker Lane Colors in Tracks	Цвета маркеров на дорожках
+Show Target Playlists after Sending a Clip Selection	Показывать плейлисты после отправки клипов
+SigGen	Генератор сигнала
+Sketch to Front	Эскиз на передний план
+Slewing	Плавный переход
+Spread	Ширина
+Standard VCA Logic for Group Attributes	Обычная логика VCA для групп
+Start (ticks)	Начало (тики)
+Static clip gain and transition lengths are transferred. See the import warnings for effects and approximations.	Перенесены усиление клипов и длина переходов. Остальное — в предупреждениях импорта.
+Steep Breakpoint Smoothing Time	Сглаживание резких точек
+SubSynth	Синтез низа
+Suppress Name Dialog when Creating New Playlists	Не спрашивать имя нового плейлиста
+TShift	Сдвиг времени
+The audio settings were changed outside this window; your unapplied changes were replaced.	Настройки звука изменились в другом месте; непринятые правки заменены.
+Timecode 2	Тайм-код 2
+Timeline Insertion and Play Start Follow Playback	Точка вставки следует за воспроизведением
+Touch Timeout	Задержка касания
+Touch/Latch	Касание/Фиксация
+Track Collaboration	Совместная работа
+Track and Master Meter Types	Вид индикаторов дорожек и мастера
+Track and Master Meter Types Linked	Одинаковые индикаторы
+Unknown label	Неизвестная метка
+Use Absolute Pan Linking	Связывать панораму по значению
+Use F11 for Wait for Note	F11 — ждать ноту
+Use Separate Play and Stop Keys	Отдельные клавиши пуска и остановки
+Vel +10	Сила +10
+Vel −10	Сила −10
+Velocity +	Сила +
+Vertical MIDI Zoom	Масштаб MIDI по вертикали
+Write	Запись
+Write to Notes	Записать в ноты
+Zoomer	Лупа
+bar(s)	такт.
+bpm	BPM
+change meter	смена размера
+change velocity	смена силы
+cut	вырезать
+in	вх
+isn't in this session	нет в проекте
+kind	вид
+message	сообщение
+name	имя
+key:Down	Вниз
+key:Left	Влево
+key:Right	Вправо
+key:Space	Пробел
+key:Up	Вверх
+nothing is selected	ничего не выделено
+not a MIDI or instrument track	это не MIDI-дорожка и не инструмент
+scale	масштаб
+shape	форма
+select a VCA master	выберите мастер VCA
+select a clip in the Clip List	выберите клип в списке
+start bpm 	начальный темп 
+end bpm 	конечный темп 
+an output named `{name}` exists	выход «{name}» уже есть
+a group needs at least one track	в группе нужна хотя бы одна дорожка

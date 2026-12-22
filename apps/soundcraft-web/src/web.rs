@@ -2,6 +2,8 @@
 
 use soundcraft_engine::{Engine, io};
 use soundcraft_ui_egui::dialogs::Dialog;
+use soundcraft_ui_egui::localization::{self, Language};
+use soundcraft_ui_egui::localized_format;
 use soundcraft_ui_egui::sampler_window::SampleRead;
 use soundcraft_ui_egui::{Services, SoundApp};
 use std::cell::RefCell;
@@ -14,17 +16,21 @@ mod bridge;
 const CANVAS_ID: &str = "soundcraft_canvas";
 const LOADING_ID: &str = "soundcraft_loading";
 
+/// The language the browser asks for, for text shown before or outside a running app.
+fn browser_language() -> Language {
+    Language::default()
+}
+
 pub fn start() {
     eframe::WebLogger::init(log::LevelFilter::Info).ok();
     // AI Звук: the interface in Russian, saved projects to the page (the user's projects on
     // the server), exports as downloads, and the page's assistant panel (`window.aiaudition`).
-    soundcraft_ui_egui::ru::install();
     io::set_deliver(deliver);
     if let Err(e) = bridge::install() {
         log::error!("couldn't install window.aiaudition: {e:?}");
     }
     wasm_bindgen_futures::spawn_local(async {
-        let Some(document) = web_sys::window().and_then(|w| w.document()) else {
+                let Some(document) = web_sys::window().and_then(|w| w.document()) else {
             log::error!("no document");
             return;
         };
@@ -55,20 +61,17 @@ pub fn start() {
                         e.mark_clean();
                         e
                     };
+                    soundcraft_ui_egui::framework::install_headless(&cc.egui_ctx);
                     let player = soundcraft_playback::Player::new(Arc::new(engine.session().clone()));
                     let inbox: Inbox = Rc::default();
                     let (requests, control) = std::sync::mpsc::channel();
                     bridge::connect(requests, inbox.clone(), cc.egui_ctx.clone());
                     let services = Services {
-                        // The house at the right of the menu bar goes back to the site; the AI chip
-                        // opens the page's AI menu.
-                        go_home: Some(Box::new(go_home)),
+                        // «ИИ» in the menu bar opens the page's AI menu.
                         ai_assist: Some(Box::new(bridge::ai_menu)),
                         ..Services::default()
                     };
-                    let mut app = SoundApp::new(engine, Some(player), services).with_control(control);
-                    // The Brand theme (Light, Dark and System stay in Preferences and the panel's theme menu).
-                    app.ui.theme = soundcraft_ui_egui::theme::ThemeMode::Brand;
+                    let app = SoundApp::new(engine, Some(player), services).with_control(control);
                     Ok(Box::new(WebShell { app, inbox, samples: Rc::default() }))
                 }),
             )
@@ -123,11 +126,11 @@ impl Purpose {
         }
     }
 
-    fn filter(self) -> (&'static str, Vec<&'static str>) {
+    fn filter(self) -> (String, Vec<&'static str>) {
         match self {
-            Self::Session => ("Проект AI Звук", SESSION_EXTS.to_vec()),
-            Self::Audio => ("Звук", craft_audio::DECODE_EXTENSIONS.to_vec()),
-            Self::Midi => ("MIDI", MIDI_EXTS.to_vec()),
+            Self::Session => (localization::text("SoundCraft Session").to_owned(), SESSION_EXTS.to_vec()),
+            Self::Audio => (localization::text("Audio").to_owned(), craft_audio::DECODE_EXTENSIONS.to_vec()),
+            Self::Midi => (localization::text("MIDI").to_owned(), MIDI_EXTS.to_vec()),
         }
     }
 }
@@ -157,9 +160,12 @@ impl WebShell {
         let Some(purpose) = purpose else { return };
         self.app.dialogs.open = None;
         let (inbox, ctx) = (self.inbox.clone(), ctx.clone());
+        let (label, exts) = {
+            let _language = localization::enter(self.app.ui.language);
+            purpose.filter()
+        };
         wasm_bindgen_futures::spawn_local(async move {
-            let (label, exts) = purpose.filter();
-            let Some(file) = rfd::AsyncFileDialog::new().add_filter(label, &exts).pick_file().await else { return };
+            let Some(file) = rfd::AsyncFileDialog::new().add_filter(&label, &exts).pick_file().await else { return };
             let bytes = file.read().await;
             inbox.borrow_mut().push((purpose, file.file_name(), bytes));
             ctx.request_repaint();
@@ -196,6 +202,7 @@ impl WebShell {
     }
 
     fn handle(&mut self, purpose: Purpose, name: String, bytes: Vec<u8>) {
+        let _language = localization::enter(self.app.ui.language);
         let e = &mut self.app.engine;
         let at = e.session().edit.selection.start.max(0);
         let result = match purpose {
@@ -205,15 +212,15 @@ impl WebShell {
             Purpose::Audio => {
                 let before = e.session_arc();
                 io::import_audio_bytes(e, &name, &bytes, None, None, at).map(|_| {
-                    e.push_undo("Import Audio", before);
-                    format!("Импортирован файл {name}")
+                    e.push_undo(localization::text("Import Audio"), before);
+                    localized_format!("Imported {name}", name = name)
                 })
             }
             Purpose::Midi => {
                 let before = e.session_arc();
                 io::import_midi_bytes(e, &bytes, at, true).map(|_| {
-                    e.push_undo("Import MIDI", before);
-                    format!("Импортирован файл {name}")
+                    e.push_undo(localization::text("Import MIDI"), before);
+                    localized_format!("Imported {name}", name = name)
                 })
             }
         };
@@ -238,12 +245,14 @@ impl eframe::App for WebShell {
         self.take_path_prompt(ctx);
         bridge::poll_replies();
         bridge::dirty(self.app.engine.is_dirty());
+        self.app.close_path(ctx);
     }
 
     /// Forward raw input to the shared app hook so scripted gestures and host-key protection behave like the desktop
     /// shell.
     fn raw_input_hook(&mut self, ctx: &egui::Context, raw: &mut egui::RawInput) {
         self.app.raw_input_hook(ctx, raw);
+        self.app.before_input(ctx, raw);
     }
 
     fn ui(&mut self, ui: &mut egui::Ui, _frame: &mut eframe::Frame) {
@@ -262,22 +271,6 @@ fn deliver(name: &str, bytes: &[u8]) -> Result<(), String> {
     download(name, bytes)
 }
 
-/// Leave the editor for the site it lives on: `window.STUDIO_CONFIG.homeUrl` (studio/config.js,
-/// made absolute by the panel), one level up without it.
-fn go_home() {
-    let Some(window) = web_sys::window() else { return };
-    let url = js_sys::Reflect::get(&window, &"STUDIO_CONFIG".into())
-        .ok()
-        .filter(|c| c.is_object())
-        .and_then(|c| js_sys::Reflect::get(&c, &"homeUrl".into()).ok())
-        .and_then(|u| u.as_string())
-        .filter(|u| !u.trim().is_empty())
-        .unwrap_or_else(|| "../".to_string());
-    if let Err(e) = window.location().set_href(&url) {
-        log::error!("couldn't go to {url}: {e:?}");
-    }
-}
-
 /// `text` safe inside HTML.
 fn html_escape(text: &str) -> String {
     text.replace('&', "&amp;").replace('<', "&lt;").replace('>', "&gt;")
@@ -285,7 +278,8 @@ fn html_escape(text: &str) -> String {
 
 /// Hand a saved or exported file to the person as a download named `name`.
 fn download(name: &str, bytes: &[u8]) -> Result<(), String> {
-    let js = |e: wasm_bindgen::JsValue| format!("download failed: {e:?}");
+    let _language = localization::enter(browser_language());
+    let js = |e: wasm_bindgen::JsValue| localized_format!("Download failed: {}", format!("{e:?}"));
     let window = web_sys::window().ok_or("no window")?;
     let document = window.document().ok_or("no document")?;
     let parts = js_sys::Array::of1(&js_sys::Uint8Array::from(bytes));
