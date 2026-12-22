@@ -12,7 +12,7 @@
 //   AI_AUDITION_MODEL           модель помощника (по умолчанию GLOBAL_MODEL)
 //   AI_AUDITION_CONTEXT         размер контекста (по умолчанию GLOBAL_MODEL_CONTEXT или 32768)
 //   AI_AUDITION_TIMEOUT         сколько секунд ждать ответа модели (по умолчанию 180)
-//   AI_AUDITION_MAX_TOKENS      максимум токенов в ответе (по умолчанию 2048)
+//   AI_AUDITION_MAX_TOKENS      максимум токенов в ответе (по умолчанию 4096)
 //   AI_AUDITION_MAX_MB          самый большой файл в «Моих проектах», МБ (по умолчанию 200; столько же
 //                            должны пропускать nginx client_max_body_size и PHP post_max_size)
 //   AI_AUDITION_DATA_DIR        где хранить файлы пользователей (по умолчанию storage/ai-audition)
@@ -49,5 +49,5 @@ return [
     // Модель и время ожидания (адрес и модель досчитываются в assistant.php
     // после подключения config.php системы).
     'timeout'         => (int)studio_env('AI_AUDITION_TIMEOUT', '180'),
-    'max_tokens'      => (int)studio_env('AI_AUDITION_MAX_TOKENS', '2048'),
+    'max_tokens'      => (int)studio_env('AI_AUDITION_MAX_TOKENS', '4096'),
 ];
