@@ -13,6 +13,8 @@ ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 # shellcheck source=../../packaging/env.sh
 . "$ROOT/packaging/env.sh"
 
+# Точечные правки исходного проекта: русский язык, наши знак и название, ссылки, MP3.
+python3 "$ROOT/studio/build/prepare.py"
 "$ROOT/packaging/web/package.sh" "$@"
 
 # The site packaging/web/package.sh assembled (ai-audition-web-<version>/ under web-package).

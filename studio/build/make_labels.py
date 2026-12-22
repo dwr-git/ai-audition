@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Russian names for the assistant's command search.
 
-Reads the Russian interface table AI Звук is built with (crates/ui-egui/src/ru.tsv: English, a
+Reads the Russian interface table AI Звук is built with (studio/i18n/ru.tsv: English, a
 tab, Russian; `#` starts a comment) and writes studio/ru-labels.json:
 
     {"text": {"Bounce Mix": "Свести микс", ...}}
@@ -17,7 +17,7 @@ from pathlib import Path
 
 def main() -> int:
     root = Path(__file__).resolve().parents[2]
-    src = root / "crates" / "ui-egui" / "src" / "ru.tsv"
+    src = root / "studio" / "i18n" / "ru.tsv"
     dst = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("ru-labels.json")
     text: dict[str, str] = {}
     if not src.is_file():

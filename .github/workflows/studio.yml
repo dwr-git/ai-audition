@@ -55,6 +55,9 @@ jobs:
       - name: Проверить JavaScript панели
         run: for f in studio/web/*.js; do node --check "$f"; done
 
+      - name: Номер сборки в описании
+        run: sed -i "0,/^## Сборка [0-9]* —/s//## Сборка ${AI_AUDITION_BUILD} —/" studio/CHANGES.ru.md
+
       - name: Собрать сайт
         run: studio/build/package.sh
 

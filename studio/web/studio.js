@@ -58,6 +58,7 @@
   const nativeOpen = window.open.bind(window);
   window.open = function (url, ...rest) {
     const u = String(url || '');
+    if (u.startsWith('https://studio.invalid/home')) { location.href = (window.STUDIO_CONFIG && window.STUDIO_CONFIG.homeUrl) || '../'; return null; }
     if (/studio\.invalid\/bug|storytold\/[\w-]+\/issues/i.test(u)) { fbOpen('bug'); return null; }
     if (/^(https?:)?\/\//i.test(u) && !u.startsWith(location.origin)) {
       try { toast('Ссылки на внешние сайты в этой установке отключены.'); } catch { /* панель ещё не готова */ }
@@ -1882,7 +1883,7 @@
   async function setTheme(themeId) {
     applyPanelTheme(themeId);
     store.set('theme', themeId);
-    if (PC.ready()) await PC.exec('ui.theme', { mode: themeId }).catch(() => {});
+    if (PC.ready()) await PC.exec('ui.theme', { mode: themeId === 'brand' ? 'dark' : themeId }).catch(() => {});
   }
   // Тема, которая сейчас в редакторе, как бы её ни выбрали (Установка › Настройки, список в панели).
   async function watchTheme() {
@@ -1891,7 +1892,7 @@
         try {
           const ui = await PC.call('ui.inspect');
           const id = ui && ui.ui && ui.ui.theme;
-          if (typeof id === 'string') applyPanelTheme(id === 'brand' ? 'brand' : id);
+          if (typeof id === 'string') applyPanelTheme(id === 'dark' && store.get('theme', 'brand') === 'brand' ? 'brand' : id);
           // Заголовок вкладки браузера — имя проекта (окно браузера редактор сам не переименует).
           const d = await session().catch(() => null);
           document.title = d && d.name ? `${d.name}${d.dirty ? ' •' : ''} — AI Звук` : 'AI Звук';
