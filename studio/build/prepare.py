@@ -12,6 +12,7 @@ AI Звук отличается внутри редактора, — точеч
 """
 import pathlib
 import re
+import shutil
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
@@ -216,6 +217,44 @@ edit(D, '                        let p = bounce_path(path, *format);\n          
                         } else {
 ''', 'MP3: запуск')
 edit(D, '"dither": *dither && bit_depth.as_str() != "32f"}),\n                        );\n', '"dither": *dither && bit_depth.as_str() != "32f"})\n                        });\n', 'MP3: запуск, конец')
+
+# Окно с именем файла: поле сразу под клавиатурой, имя без расширения выделено.
+edit(U + 'dialogs.rs', '    crate::widgets::named_text_field(ui.add(egui::TextEdit::singleline(path).desired_width(420.0)), label);\n    let mut params = json!({});\n',
+     """    let field = crate::widgets::named_text_field(ui.add(egui::TextEdit::singleline(path).desired_width(420.0)), label);
+    let (seen, now) = (field.id.with("opened"), ui.ctx().cumulative_pass_nr());
+    let before = ui.data_mut(|d| d.get_temp::<u64>(seen));
+    ui.data_mut(|d| d.insert_temp(seen, now));
+    if before.is_none_or(|b| b + 3 < now) {
+        field.request_focus();
+        if let Some(mut state) = egui::TextEdit::load_state(ui.ctx(), field.id) {
+            let stem = path.rfind('.').map_or(path.as_str(), |dot| path.get(..dot).unwrap_or(path.as_str())).chars().count();
+            state.cursor.set_char_range(Some(egui::text::CCursorRange::two(egui::text::CCursor::new(0), egui::text::CCursor::new(stem))));
+            state.store(ui.ctx(), field.id);
+        }
+    }
+    let mut params = json!({});
+""", 'имя файла сразу под клавиатурой')
+
+# Слова общих элементов каркаса — по-русски (studio/bridge/framework_ru.rs и .tsv, одни на все наши программы).
+for _e in ('rs', 'tsv'):
+    shutil.copyfile(ROOT / f'studio/bridge/framework_ru.{_e}', ROOT / U / f'framework_ru.{_e}')
+_c = (ROOT / 'crates/ui-egui/Cargo.toml').read_text(encoding='utf-8')
+if 'craft-i18n' not in _c:
+    _rev = re.search(r'^name = "craft-host"\n(?:.*\n)*?source = "git\+https://github\.com/storytold/craft-libs\?rev=([0-9a-f]{40})', (ROOT / 'Cargo.lock').read_text(encoding='utf-8'), re.M)
+    if not _rev:
+        stop('Cargo.lock', 'слова каркаса', 'не найдена ревизия craft-host')
+    edit('crates/ui-egui/Cargo.toml', '\n[dependencies]\n', f'\n[dependencies]\ncraft-i18n = {{ git = "https://github.com/storytold/craft-libs", rev = "{_rev[1]}" }}\n', 'слова каркаса: зависимость')
+edit(U + 'lib.rs', 'pub mod framework;\n', 'pub mod framework;\nmod framework_ru;\n', 'слова каркаса: модуль')
+_p = ROOT / (U + 'framework.rs')
+_s = _p.read_text(encoding='utf-8')
+if 'framework_ru::words' in _s:
+    done.append('= слова каркаса')
+else:
+    _s, _n = re.subn(r'Host::builder\((AppInfo \{[^{}]*\})\)', r'crate::framework_ru::words(Host::builder(\1))', _s)
+    if _n != 1:
+        stop(U + 'framework.rs', 'слова каркаса', f'мест: {_n}')
+    _p.write_text(_s, encoding='utf-8')
+    done.append('+ слова каркаса')
 
 print('prepare.py:', NAME)
 for d in done:
