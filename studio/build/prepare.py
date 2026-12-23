@@ -332,6 +332,7 @@ fn resolve_dark(theme: &ThemeDef, base: Tokens) -> Tokens {
 fn resolve_over(theme: &ThemeDef, mode: Mode, base: Tokens) -> Tokens {
 """, 'фирменная тема: расчёт палитры')
 edit('apps/soundcraft-web/src/web.rs', '        self.app.raw_input_hook(ctx, raw);\n', '        if soundcraft_ui_egui::dwr_theme::set(' + PAGE_BRAND + ') {\n            soundcraft_ui_egui::theme::apply(ctx, soundcraft_ui_egui::theme::is_light());\n            ctx.request_repaint();\n        }\n        self.app.raw_input_hook(ctx, raw);\n', 'фирменная тема: со страницы')
+edit(U + 'theme.rs', '    v.menu_corner_radius = egui::CornerRadius::same(4);\n', '    v.menu_corner_radius = egui::CornerRadius::same(4);\n    crate::dwr_theme::visuals(&mut v);\n', 'фирменная тема: заголовки окон')
 
 print('prepare.py:', NAME)
 for d in done:
