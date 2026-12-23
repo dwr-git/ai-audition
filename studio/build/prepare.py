@@ -256,6 +256,83 @@ else:
     _p.write_text(_s, encoding='utf-8')
     done.append('+ слова каркаса')
 
+# === Фирменная тема внутри редактора ===
+
+# Фирменная тема внутри редактора (studio/bridge/dwr_theme.rs, один на все наши программы): тёмная тема получает
+# тёмно-синие поверхности и фиолетовый акцент панели помощника, пока на странице выбрана «Фирменная».
+U = 'crates/ui-egui/src/'
+shutil.copyfile(ROOT / 'studio/bridge/dwr_theme.rs', ROOT / U / 'dwr_theme.rs')
+edit(U + 'lib.rs', 'pub mod theme;\n', 'pub mod theme;\npub mod dwr_theme;\n', 'фирменная тема: модуль')
+PAGE_BRAND = 'eframe::web_sys::window().and_then(|w| w.document()).and_then(|d| d.document_element()).is_some_and(|e| e.class_name().split_whitespace().any(|c| c == "studio-brand"))'
+
+
+def brand_tokens(path, keep=(), **kinds):
+    """Метод Tokens::brand(): каждое поле-цвет перекрашивается само (auto), кроме перечисленных."""
+    s = (ROOT / path).read_text(encoding='utf-8')
+    body = s.split('pub struct Tokens {', 1)[1].split('\n}', 1)[0]
+    fields = [l.split(':')[0].replace('pub', '').strip() for l in body.splitlines() if l.strip().startswith('pub ') and l.strip().endswith(': Color32,')]
+    how = {f: k for k, fs in kinds.items() for f in fs}
+    lost = [f for f in list(how) + list(keep) if f not in fields]
+    if lost or len(fields) < 15:
+        stop(path, 'фирменная тема: цвета', f'нет полей: {lost}, всего {len(fields)}')
+    fixed = {'solid': 'crate::dwr_theme::VIOLET', 'hover': 'crate::dwr_theme::VIOLET_HOVER', 'white': 'Color32::WHITE'}
+    rows = ''.join(f'            {f}: ' + (fixed.get(how.get(f)) or f'crate::dwr_theme::{how.get(f, "auto")}(self.{f})') + ',\n' for f in fields if f not in keep)
+    (ROOT / path).write_text(s + f"""
+impl Tokens {{
+    /// Эти же цвета в фирменной теме (crate::dwr_theme).
+    pub(crate) fn brand(self) -> Self {{
+        Tokens {{
+{rows}            ..self
+        }}
+    }}
+}}
+""", encoding='utf-8')
+    done.append(f'+ фирменная тема: {len(fields)} цветов')
+
+
+brand_tokens(U + 'theme.rs', keep=('counter_bg', 'counter_text', 'mode_on', 'mode_on_text', 'mode_off_text', 'mode_grid', 'mode_grid_relative', 'slot_pre_fader', 'big_counter_bg', 'meter_bg', 'playhead', 'auto_latch'), solid=('accent',), white=('on_selection',), soft=('row_selected', 'header_selected', 'strip_selected'))
+edit(U + 'theme.rs', '        RESOLVED[usize::from(is_light())]\n', """        // Фирменная тема (crate::dwr_theme).
+        if !is_light() && crate::dwr_theme::on() {
+            return BRAND.1;
+        }
+        RESOLVED[usize::from(is_light())]
+""", 'фирменная тема: палитра')
+edit(U + 'theme.rs', 'pub(crate) fn shared_theme() -> Arc<ThemeDef> {\n', """pub(crate) fn shared_theme() -> Arc<ThemeDef> {
+    if crate::dwr_theme::on() {
+        return Arc::clone(&BRAND.0);
+    }
+""", 'фирменная тема: каркас')
+edit(U + 'theme.rs', 'pub(crate) fn builtin_theme() -> ThemeDef {\n', """pub(crate) fn builtin_theme() -> ThemeDef {
+    theme_of(Tokens::DARK)
+}
+
+/// Фирменная тема (crate::dwr_theme): определение для каркаса и цвета программы, посчитанные один раз.
+static BRAND: LazyLock<(Arc<ThemeDef>, Tokens)> = LazyLock::new(|| {
+    let dark = Tokens::DARK.brand();
+    let mut def = theme_of(dark);
+    def.pins.dark.colors.insert(ColorToken::AccentText, Rgba([0xb9, 0xbb, 0xfb, 0xff]));
+    let tokens = resolve_dark(&def, dark);
+    (Arc::new(def), tokens)
+});
+
+/// Тема с тёмной половиной из `d`.
+fn theme_of(d: Tokens) -> ThemeDef {
+""", 'фирменная тема: определение')
+edit(U + 'theme.rs', '    let (d, l) = (Tokens::DARK, Tokens::LIGHT);\n', '    let l = Tokens::LIGHT;\n', 'фирменная тема: светлая половина прежняя')
+edit(U + 'theme.rs', '    let mut t = if mode == Mode::Light { Tokens::LIGHT } else { Tokens::DARK };\n', '    let mut t = if mode == Mode::Light { Tokens::LIGHT } else { base };\n', 'фирменная тема: основа палитры')
+edit(U + 'theme.rs', 'fn resolve_tokens(theme: &ThemeDef, mode: Mode) -> Tokens {\n', """fn resolve_tokens(theme: &ThemeDef, mode: Mode) -> Tokens {
+    resolve_over(theme, mode, Tokens::DARK)
+}
+
+fn resolve_dark(theme: &ThemeDef, base: Tokens) -> Tokens {
+    resolve_over(theme, Mode::Dark, base)
+}
+
+/// `base` — тёмная таблица цветов, которых нет в теме каркаса.
+fn resolve_over(theme: &ThemeDef, mode: Mode, base: Tokens) -> Tokens {
+""", 'фирменная тема: расчёт палитры')
+edit('apps/soundcraft-web/src/web.rs', '        self.app.raw_input_hook(ctx, raw);\n', '        if soundcraft_ui_egui::dwr_theme::set(' + PAGE_BRAND + ') {\n            soundcraft_ui_egui::theme::apply(ctx, soundcraft_ui_egui::theme::is_light());\n            ctx.request_repaint();\n        }\n        self.app.raw_input_hook(ctx, raw);\n', 'фирменная тема: со страницы')
+
 print('prepare.py:', NAME)
 for d in done:
     print('  ', d)
